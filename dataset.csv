@@ -1,0 +1,699 @@
+1,benign,1000025,alive,Cytological,1,User-User,Female,Both breasts,Cluster1,0,7,National,Surgery,Anomalous coronary artery repair,0.7856,0.7856,CTScan
+2,benign,1002945,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Anomalous coronary artery repair,0.7846,0.7846,Checkup
+3,Suspicious,1015425,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,6,'Royal Liverpool Children''s Hospital',Surgery,Anomalous coronary artery repair,0.7826,0.7826,Payment
+4,benign,1016277,dead,Cytological,0,User-Item,Female,Right breast,Cluster1,0,5,Glenfield Hospital,Surgery,Anomalous coronary artery repair,1.7856,1.7856,Mrscan
+5,Normal,1017023,alive,Histological,4,User-User,Male,Left breast,Cluster1,4,7,'Guy''s Hospital',Surgery,Anomalous coronary artery repair,1.7846,1.7846,Pharmacy
+6,malignant,1017122,alive,Cytological,3,User-Item,Female,Left breast,Cluster1,2,7,Royal Brompton Hospital,Surgery,Anomalous coronary artery repair,1.7826,1.7826,Consultion
+7,benign,1018099,alive,Cytological,2,User-User,Female,Both breasts,Cluster1,1,5,Birmingham Childrens Hospital,Surgery,Anomalous coronary artery repair,2.7856,2.7856,CTScan
+8,benign,1018561,dead,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Anomalous coronary artery repair,2.7846,2.7846,Checkup
+9,Normal,1033078,alive,Cytological,2,User-User,Female,Right breast,Cluster1,1,5,Freeman Hospital,Surgery,Anomalous coronary artery repair,2.7826,2.7826,Payment
+10,Benign,1033078,alive,Histological,3,User-User,Female,Right breast,Cluster1,2,7,University College Hospital London,Surgery,Anomalous coronary artery repair,3.7856,3.7856,Mrscan
+11,Uncertain,1035283,alive,Cytological,1,User-User,Female,Left breast,Cluster1,1,7,'Bristol Children''s Hospital',Surgery,Anomalous coronary artery repair,1.7856,1.7856,Pharmacy
+12,Suspicious,1036172,dead,Cytological,0,User-Item,Male,Left breast,Cluster1,0,6,John Radcliffe Hospital,Surgery,Anomalous coronary artery repair,1.7846,1.7846,Consultion
+13,Malignant,1041801,alive,Cytological,3,User-Item,Female,Left breast,Cluster1,2,6,National,Surgery,Aortic root replacement (not Ross),1.7826,1.7826,CTScan
+14,benign,1043999,alive,Cytological,3,Interpersonal,Female,Left breast,Cluster1,3,5,Royal Brompton Hospital,Surgery,Aortic root replacement (not Ross),2.7856,2.7856,Checkup
+15,malignant,1044572,alive,Cytological,16,Interpersonal,Female,Left breast,Cluster1,12,5,Wessex Cardiothoracic Centre Southampton,Surgery,Aortic root replacement (not Ross),2.7846,2.7846,Payment
+16,malignant,1047630,dead,Histological,1,Interpersonal,Female,Right breast,Cluster1,1,5,Freeman Hospital,Surgery,Aortic root replacement (not Ross),2.7826,2.7826,Mrscan
+17,benign,1048672,alive,Cytological,0,User-Item,Female,Right breast,Cluster1,0,5,'Bristol Children''s Hospital',Surgery,Aortic root replacement (not Ross),3.7856,3.7856,Pharmacy
+18,benign,1049815,alive,Cytological,3,Interpersonal,Male,Both breasts,Cluster1,2,5,Glenfield Hospital,Surgery,Aortic root replacement (not Ross),3.7846,3.7846,Consultion
+19,malignant,1050670,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,Yorkshire Heart Centre,Surgery,Aortic root replacement (not Ross),3.7826,3.7826,CTScan
+20,benign,1050718,dead,Cytological,3,Interpersonal,Female,Right breast,Cluster1,2,5,University College Hospital London,Surgery,Aortic root replacement (not Ross),4.7856,4.7856,Checkup
+21,malignant,1054590,alive,Histological,0,User-Item,Female,Both breasts,Cluster1,0,7,'Guy''s Hospital',Surgery,Aortic root replacement (not Ross),2.7856,2.7856,Payment
+22,malignant,1054593,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,Liverpool Heart and Chest Hospital,Surgery,Aortic root replacement (not Ross),2.7846,2.7846,Mrscan
+23,benign,1056784,alive,Cytological,0,User-User,Female,Right breast,Cluster1,0,9,John Radcliffe Hospital,Surgery,Aortic root replacement (not Ross),2.7826,2.7826,Pharmacy
+24,malignant,1057013,dead,Cytological,0,User-User,Female,Right breast,Cluster1,0,9,Great Ormond Street Hospital for Sick Children,Surgery,Aortic root replacement (not Ross),3.7856,3.7856,Consultion
+25,benign,1059552,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster1,0,5,Birmingham Childrens Hospital,Surgery,Aortic root replacement (not Ross),3.7846,3.7846,CTScan
+26,malignant,1065726,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,Manchester Royal Infirmary,Surgery,Aortic root replacement (not Ross),3.7826,3.7826,Checkup
+27,benign,1066373,alive,Histological,0,Interpersonal,Female,Left breast,Cluster2,0,5,Nottingham City Hospital,Surgery,Aortic root replacement (not Ross),4.7856,4.7856,Payment
+28,benign,1066979,dead,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,'Royal Liverpool Children''s Hospital',Surgery,Aortic root replacement (not Ross),4.7846,4.7846,Mrscan
+29,benign,1067444,alive,Cytological,4,User-User,Female,Left breast,Cluster2,3,9,'St George''s Hospital',Surgery,Aortic root replacement (not Ross),4.7826,4.7826,Pharmacy
+30,benign,1070935,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,5,'King''s College Hospital',Surgery,Aortic root replacement (not Ross),5.7856,5.7856,Consultion
+31,benign,1070935,alive,Cytological,0,User-User,Male,Right breast,Cluster2,0,9,Queen Elizabeth Hospital Birmingham,Surgery,Aortic root replacement (not Ross),3.7856,3.7856,CTScan
+32,benign,1071760,dead,Histological,0,User-Item,Female,Both breasts,Cluster2,0,7,Royal Sussex County Hospital,Surgery,Aortic root replacement (not Ross),3.7846,3.7846,Checkup
+33,malignant,1072179,alive,Cytological,3,Interpersonal,Female,Left breast,Cluster2,2,5,National,Surgery,Aortic Valve Replacement - non Ross,3.7826,3.7826,Payment
+34,benign,1074610,alive,Cytological,0,User-Item,Female,Right breast,Cluster2,0,5,Royal Brompton Hospital,Surgery,Aortic Valve Replacement - non Ross,4.7856,4.7856,Mrscan
+35,benign,1075123,alive,Cytological,0,User-User,Female,Both breasts,Cluster2,0,9,John Radcliffe Hospital,Surgery,Aortic Valve Replacement - non Ross,4.7846,4.7846,Pharmacy
+36,benign,1079304,dead,Cytological,0,User-Item,Female,Left breast,Cluster2,0,7,'Bristol Children''s Hospital',Surgery,Aortic Valve Replacement - non Ross,4.7826,4.7826,Consultion
+37,malignant,1080185,alive,Cytological,0,User-User,Female,Right breast,Cluster2,0,9,'Guy''s Hospital',Surgery,Aortic Valve Replacement - non Ross,5.7856,5.7856,Mrscan
+38,benign,1081791,alive,Histological,0,User-User,Male,Right breast,Cluster2,0,9,Yorkshire Heart Centre,Surgery,Aortic Valve Replacement - non Ross,5.7846,5.7846,Pharmacy
+39,malignant,1084584,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,Wessex Cardiothoracic Centre Southampton,Surgery,Aortic Valve Replacement - non Ross,5.7826,5.7826,Consultion
+40,malignant,1091262,dead,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,Glenfield Hospital,Surgery,Aortic Valve Replacement - non Ross,6.7856,6.7856,CTScan
+41,benign,1096800,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,Birmingham Childrens Hospital,Surgery,Aortic Valve Replacement - non Ross,4.7856,4.7856,Checkup
+42,malignant,1099510,alive,Cytological,0,User-Item,Female,Left breast,Cluster2,0,6,Queen Elizabeth Hospital Birmingham,Surgery,Aortic Valve Replacement - non Ross,4.7846,4.7846,Payment
+43,malignant,1100524,alive,Histological,0,User-Item,Female,Left breast,Cluster2,0,6,Liverpool Heart and Chest Hospital,Surgery,Aortic Valve Replacement - non Ross,4.7826,4.7826,Mrscan
+44,malignant,1102573,dead,Cytological,0,Interpersonal,Male,Right breast,Cluster2,0,5,University College Hospital London,Surgery,Aortic Valve Replacement - non Ross,5.7856,5.7856,Pharmacy
+45,malignant,1103608,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,5,Royal Sussex County Hospital,Surgery,Aortic Valve Replacement - non Ross,5.7846,5.7846,Consultion
+46,benign,1103722,alive,Cytological,1,Interpersonal,Female,Both breasts,Cluster2,1,5,Freeman Hospital,Surgery,Aortic Valve Replacement - non Ross,5.7826,5.7826,CTScan
+47,malignant,1105257,alive,Cytological,0,User-Item,Female,Left breast,Cluster2,0,5,Manchester Royal Infirmary,Surgery,Aortic Valve Replacement - non Ross,6.7856,6.7856,Checkup
+48,benign,1105524,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,6,'St George''s Hospital',Surgery,Aortic Valve Replacement - non Ross,6.7846,6.7846,Payment
+49,benign,1106095,alive,Histological,1,Interpersonal,Female,Both breasts,Cluster2,0,6,'Royal Liverpool Children''s Hospital',Surgery,Aortic Valve Replacement - non Ross,6.7826,6.7826,Mrscan
+50,malignant,1106829,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,6,Nottingham City Hospital,Surgery,Aortic Valve Replacement - non Ross,7.7856,7.7856,Pharmacy
+51,malignant,1108370,alive,Cytological,0,User-Item,Male,Right breast,Cluster2,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Aortic Valve Replacement - non Ross,5.7856,5.7856,Consultion
+52,malignant,1108449,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,7,'King''s College Hospital',Surgery,Aortic Valve Replacement - non Ross,5.7846,5.7846,CTScan
+53,malignant,1110102,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,8,Northern General Hospital,Surgery,Aortic Valve Replacement - non Ross,5.7826,5.7826,Checkup
+54,malignant,1110503,alive,Histological,0,User-User,Female,Left breast,Cluster2,0,8,National,Surgery,Aortic valve replacement - Ross,6.7856,6.7856,Payment
+55,malignant,1110524,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,6,Royal Brompton Hospital,Surgery,Aortic valve replacement - Ross,6.7846,6.7846,Mrscan
+56,malignant,1111249,dead,Cytological,3,Interpersonal,Female,Left breast,Cluster2,3,6,Freeman Hospital,Surgery,Aortic valve replacement - Ross,6.7826,6.7826,Pharmacy
+57,malignant,1112209,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster2,0,6,Birmingham Childrens Hospital,Surgery,Aortic valve replacement - Ross,7.7856,7.7856,Consultion
+58,malignant,1113038,alive,Cytological,0,User-User,Female,Right breast,Cluster2,0,9,'Royal Liverpool Children''s Hospital',Surgery,Aortic valve replacement - Ross,7.7846,7.7846,Mrscan
+59,malignant,1113483,alive,Cytological,0,User-User,Female,Right breast,Cluster2,0,9,Great Ormond Street Hospital for Sick Children,Surgery,Aortic valve replacement - Ross,7.7826,7.7826,Pharmacy
+60,malignant,1113906,dead,Histological,0,Interpersonal,Female,Both breasts,Cluster2,0,6,Wessex Cardiothoracic Centre Southampton,Surgery,Aortic valve replacement - Ross,8.7856,8.7856,Consultion
+61,malignant,1115282,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,'Guy''s Hospital',Surgery,Aortic valve replacement - Ross,6.7856,6.7856,CTScan
+62,benign,1115293,alive,Cytological,0,User-Item,Female,Right breast,Cluster2,0,7,'Bristol Children''s Hospital',Surgery,Aortic valve replacement - Ross,6.7846,6.7846,Checkup
+63,Normal,1116116,alive,Cytological,0,Interpersonal,Female,Both breasts,Cluster2,0,6,Glenfield Hospital,Surgery,Aortic valve replacement - Ross,6.7826,6.7826,Payment
+64,Benign,1116132,dead,Cytological,0,User-Item,Male,Left breast,Cluster2,0,5,Queen Elizabeth Hospital Birmingham,Surgery,Aortic valve replacement - Ross,7.7856,7.7856,Mrscan
+65,Uncertain,1116192,alive,Histological,0,User-User,Female,Right breast,Cluster2,0,9,Manchester Royal Infirmary,Surgery,Aortic valve replacement - Ross,7.7846,7.7846,Pharmacy
+66,Suspicious,1116998,alive,Cytological,0,User-Item,Female,Right breast,Cluster2,0,7,University College Hospital London,Surgery,Aortic valve replacement - Ross,7.7826,7.7826,Consultion
+67,Malignant,1117152,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,National,Surgery,Aortic valvoplasty,8.7856,8.7856,CTScan
+68,malignant,1118039,dead,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,Freeman Hospital,Surgery,Aortic valvoplasty,8.7846,8.7846,Checkup
+69,malignant,1120559,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,9,Wessex Cardiothoracic Centre Southampton,Surgery,Aortic valvoplasty,8.7826,8.7826,Payment
+70,benign,1121732,alive,Cytological,0,User-User,Male,Left breast,Cluster2,0,9,'Guy''s Hospital',Surgery,Aortic valvoplasty,9.7856,9.7856,Mrscan
+71,benign,1121919,alive,Histological,0,User-User,Female,Left breast,Cluster1,0,9,Great Ormond Street Hospital for Sick Children,Surgery,Aortic valvoplasty,7.7856,7.7856,Pharmacy
+72,malignant,1123061,dead,Cytological,0,User-Item,Female,Right breast,Cluster1,0,9,Glenfield Hospital,Surgery,Aortic valvoplasty,7.7846,7.7846,Consultion
+73,benign,1124651,alive,Cytological,0,User-Item,Female,Right breast,Cluster1,0,6,Royal Brompton Hospital,Surgery,Aortic valvoplasty,7.7826,7.7826,CTScan
+74,malignant,1125035,alive,Cytological,0,Interpersonal,Female,Both breasts,Cluster1,0,6,'Royal Liverpool Children''s Hospital',Surgery,Aortic valvoplasty,8.7856,8.7856,Checkup
+75,malignant,1126417,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,6,Birmingham Childrens Hospital,Surgery,Aortic valvoplasty,8.7846,8.7846,Payment
+76,benign,1131294,dead,Histological,2,Interpersonal,Female,Right breast,Cluster1,2,6,Yorkshire Heart Centre,Surgery,Aortic valvoplasty,8.7826,8.7826,Mrscan
+77,benign,1132347,alive,Cytological,0,User-Item,Male,Both breasts,Cluster1,0,5,Manchester Royal Infirmary,Surgery,Aortic valvoplasty,9.7856,9.7856,Pharmacy
+78,benign,1133041,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,6,'Bristol Children''s Hospital',Surgery,Aortic valvoplasty,9.7846,9.7846,Consultion
+79,benign,1133136,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,6,Queen Elizabeth Hospital Birmingham,Surgery,Aortic valvoplasty,9.7826,9.7826,Mrscan
+80,benign,1136142,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,5,John Radcliffe Hospital,Surgery,Aortic valvoplasty,10.7856,10.7856,Pharmacy
+81,benign,1137156,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,University College Hospital London,Surgery,Aortic valvoplasty,8.7856,8.7856,Consultion
+82,benign,1143978,alive,Histological,0,Interpersonal,Female,Left breast,Cluster1,0,6,National,Surgery,Aortic valvotomy,8.7846,8.7846,CTScan
+83,benign,1143978,alive,Cytological,0,User-User,Male,Left breast,Cluster1,0,9,Birmingham Childrens Hospital,Surgery,Aortic valvotomy,8.7826,8.7826,Checkup
+84,benign,1147044,dead,Cytological,0,User-User,Female,Left breast,Cluster1,0,9,Royal Brompton Hospital,Surgery,Aortic valvotomy,9.7856,9.7856,Payment
+85,malignant,1147699,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Aortic valvotomy,9.7846,9.7846,Mrscan
+86,malignant,1147748,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,5,Freeman Hospital,Surgery,Aortic valvotomy,9.7826,9.7826,Pharmacy
+87,malignant,1148278,alive,Histological,1,Interpersonal,Female,Right breast,Cluster1,1,5,'Royal Liverpool Children''s Hospital',Surgery,Aortic valvotomy,10.7856,10.7856,Consultion
+88,malignant,1148873,dead,Cytological,0,User-User,Female,Both breasts,Cluster1,0,9,'Bristol Children''s Hospital',Surgery,Aortic valvotomy,10.7846,10.7846,CTScan
+89,benign,1152331,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,9,Great Ormond Street Hospital for Sick Children,Surgery,Aortic valvotomy,10.7826,10.7826,Checkup
+90,benign,1155546,alive,Cytological,4,Interpersonal,Male,Right breast,Cluster1,4,5,Yorkshire Heart Centre,Surgery,Aortic valvotomy,11.7856,11.7856,Payment
+91,benign,1156272,alive,Cytological,0,User-User,Female,Both breasts,Cluster1,0,9,National,Surgery,Aortopulmonary window repair,9.7856,9.7856,Mrscan
+92,benign,1156948,dead,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Aortopulmonary window repair,9.7846,9.7846,Pharmacy
+93,benign,1157734,alive,Histological,0,Interpersonal,Female,Right breast,Cluster1,0,5,'Bristol Children''s Hospital',Surgery,Aortopulmonary window repair,9.7826,9.7826,Consultion
+94,benign,1158247,alive,Cytological,0,User-Item,Female,Right breast,Cluster1,0,7,Royal Brompton Hospital,Surgery,Aortopulmonary window repair,10.7856,10.7856,CTScan
+95,benign,1160476,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,9,Birmingham Childrens Hospital,Surgery,Aortopulmonary window repair,10.7846,10.7846,Checkup
+96,benign,1164066,dead,Cytological,0,User-Item,Male,Left breast,Cluster3,0,8,Yorkshire Heart Centre,Surgery,Aortopulmonary window repair,10.7826,10.7826,Payment
+97,benign,1165297,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,9,John Radcliffe Hospital,Surgery,Aortopulmonary window repair,11.7856,11.7856,Mrscan
+98,benign,1165790,alive,Histological,1,User-User,Female,Left breast,Cluster3,1,9,'Royal Liverpool Children''s Hospital',Surgery,Aortopulmonary window repair,11.7846,11.7846,Pharmacy
+99,malignant,1165926,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,9,'Guy''s Hospital',Surgery,Aortopulmonary window repair,11.7826,11.7826,Consultion
+100,malignant,1166630,dead,Cytological,0,User-User,Female,Right breast,Cluster3,0,9,National,Surgery,Arterial shunt,12.7856,12.7856,Mrscan
+101,malignant,1166654,alive,Cytological,0,User-User,Female,Right breast,Cluster3,0,9,Royal Brompton Hospital,Surgery,Arterial shunt,10.7856,10.7856,Pharmacy
+102,malignant,1167439,alive,Cytological,0,User-Item,Female,Both breasts,Cluster3,0,5,Yorkshire Heart Centre,Surgery,Arterial shunt,10.7846,10.7846,Consultion
+103,benign,1167471,alive,Cytological,0,User-Item,Male,Left breast,Cluster3,0,5,'Royal Liverpool Children''s Hospital',Surgery,Arterial shunt,10.7826,10.7826,CTScan
+104,malignant,1168359,dead,Histological,0,Interpersonal,Female,Right breast,Cluster3,0,5,Birmingham Childrens Hospital,Surgery,Arterial shunt,11.7856,11.7856,Checkup
+105,malignant,1168736,alive,Cytological,0,Interpersonal,Female,Both breasts,Cluster3,0,5,'Guy''s Hospital',Surgery,Arterial shunt,11.7846,11.7846,Payment
+106,malignant,1169049,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,5,Great Ormond Street Hospital for Sick Children,Surgery,Arterial shunt,11.7826,11.7826,Mrscan
+107,malignant,1170419,alive,Cytological,0,User-Item,Female,Right breast,Cluster3,0,7,'Bristol Children''s Hospital',Surgery,Arterial shunt,12.7856,12.7856,Pharmacy
+108,malignant,1170420,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster3,0,5,Glenfield Hospital,Surgery,Arterial shunt,12.7846,12.7846,Consultion
+109,benign,1171710,alive,Histological,0,Interpersonal,Male,Left breast,Cluster3,0,5,Freeman Hospital,Surgery,Arterial shunt,12.7826,12.7826,CTScan
+110,malignant,1171710,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster3,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Arterial shunt,13.7856,13.7856,Checkup
+111,benign,1171795,alive,Cytological,0,User-Item,Female,Right breast,Cluster3,0,7,John Radcliffe Hospital,Surgery,Arterial shunt,11.7856,11.7856,Payment
+112,malignant,1171845,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,5,University College Hospital London,Surgery,Arterial shunt,11.7846,11.7846,Mrscan
+113,malignant,1172152,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,9,National,Surgery,Arterial switch (for isolated transposition),11.7826,11.7826,Pharmacy
+114,malignant,1173216,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,9,Royal Brompton Hospital,Surgery,Arterial switch (for isolated transposition),12.7856,12.7856,Consultion
+115,benign,1173235,alive,Histological,0,Interpersonal,Female,Left breast,Cluster3,0,6,Great Ormond Street Hospital for Sick Children,Surgery,Arterial switch (for isolated transposition),12.7846,12.7846,CTScan
+116,benign,1173347,dead,Cytological,0,Interpersonal,Male,Left breast,Cluster3,0,6,'Guy''s Hospital',Surgery,Arterial switch (for isolated transposition),12.7826,12.7826,Checkup
+117,benign,1173347,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster3,0,6,'Bristol Children''s Hospital',Surgery,Arterial switch (for isolated transposition),13.7856,13.7856,Payment
+118,malignant,1173509,alive,Cytological,0,User-User,Female,Right breast,Cluster3,0,9,'Royal Liverpool Children''s Hospital',Surgery,Arterial switch (for isolated transposition),13.7846,13.7846,Mrscan
+119,benign,1173514,alive,Cytological,0,User-User,Female,Both breasts,Cluster3,0,9,Birmingham Childrens Hospital,Surgery,Arterial switch (for isolated transposition),13.7826,13.7826,Pharmacy
+120,benign,1173681,dead,Histological,0,Interpersonal,Female,Left breast,Cluster3,0,5,Yorkshire Heart Centre,Surgery,Arterial switch (for isolated transposition),14.7856,14.7856,Consultion
+121,benign,1174057,alive,Cytological,0,User-User,Female,Right breast,Cluster3,0,5,Glenfield Hospital,Surgery,Arterial switch (for isolated transposition),12.7856,12.7856,Mrscan
+122,benign,1174057,alive,Cytological,0,User-Item,Male,Both breasts,Cluster3,0,7,Freeman Hospital,Surgery,Arterial switch (for isolated transposition),12.7846,12.7846,Pharmacy
+123,malignant,1174131,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Arterial switch (for isolated transposition),12.7826,12.7826,Consultion
+124,malignant,1174428,dead,Cytological,0,User-Item,Female,Right breast,Cluster3,0,8,National,Surgery,Arterial switch + VSD closure,13.7856,13.7856,CTScan
+125,malignant,1175937,alive,Cytological,0,User-User,Female,Right breast,Cluster3,0,9,'Guy''s Hospital',Surgery,Arterial switch + VSD closure,13.7846,13.7846,Checkup
+126,benign,1176406,alive,Histological,0,User-Item,Female,Right breast,Cluster3,0,7,Royal Brompton Hospital,Surgery,Arterial switch + VSD closure,13.7826,13.7826,Payment
+127,malignant,1176881,alive,Cytological,0,User-User,Female,Right breast,Cluster3,0,9,Birmingham Childrens Hospital,Surgery,Arterial switch + VSD closure,14.7856,14.7856,Mrscan
+128,benign,1177027,dead,Cytological,0,User-User,Female,Right breast,Cluster3,0,9,'Bristol Children''s Hospital',Surgery,Arterial switch + VSD closure,14.7846,14.7846,Pharmacy
+129,malignant,1177399,alive,Cytological,0,User-User,Male,Both breasts,Cluster3,0,9,Great Ormond Street Hospital for Sick Children,Surgery,Arterial switch + VSD closure,14.7826,14.7826,Consultion
+130,benign,1177512,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,9,'Royal Liverpool Children''s Hospital',Surgery,Arterial switch + VSD closure,15.7856,15.7856,CTScan
+131,benign,1178580,alive,Histological,0,User-User,Female,Right breast,Cluster3,0,9,Freeman Hospital,Surgery,Arterial switch + VSD closure,13.7856,13.7856,Checkup
+132,benign,1179818,dead,Cytological,0,User-Item,Female,Right breast,Cluster4,0,5,Yorkshire Heart Centre,Surgery,Arterial switch + VSD closure,13.7846,13.7846,Payment
+133,malignant,1180194,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,8,Glenfield Hospital,Surgery,Arterial switch + VSD closure,13.7826,13.7826,Mrscan
+134,Normal,1180523,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Arterial switch + VSD closure,14.7856,14.7856,Pharmacy
+135,Benign,1180831,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster4,0,5,National,Surgery,ASD repair,14.7846,14.7846,Consultion
+136,Uncertain,1181356,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,5,Great Ormond Street Hospital for Sick Children,Surgery,ASD repair,14.7826,14.7826,CTScan
+137,Suspicious,1182404,alive,Histological,0,User-Item,Female,Left breast,Cluster4,0,7,Royal Brompton Hospital,Surgery,ASD repair,15.7856,15.7856,Checkup
+138,Malignant,1182410,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,5,Yorkshire Heart Centre,Surgery,ASD repair,15.7846,15.7846,Payment
+139,benign,1183240,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,5,'Bristol Children''s Hospital',Surgery,ASD repair,15.7826,15.7826,Mrscan
+140,benign,1183246,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster4,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,ASD repair,16.7856,16.7856,Pharmacy
+141,benign,1183516,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,8,'Royal Liverpool Children''s Hospital',Surgery,ASD repair,14.7856,14.7856,Consultion
+142,benign,1183911,alive,Histological,0,Interpersonal,Male,Right breast,Cluster4,0,5,Glenfield Hospital,Surgery,ASD repair,14.7846,14.7846,Checkup
+143,malignant,1183983,alive,Cytological,0,User-User,Female,Both breasts,Cluster4,0,9,Freeman Hospital,Surgery,ASD repair,14.7826,14.7826,Payment
+144,benign,1184184,dead,Cytological,0,User-User,Female,Left breast,Cluster4,0,9,University College Hospital London,Surgery,ASD repair,15.7856,15.7856,Mrscan
+145,benign,1184241,alive,Cytological,3,Interpersonal,Male,Both breasts,Cluster4,2,5,Birmingham Childrens Hospital,Surgery,ASD repair,15.7846,15.7846,Pharmacy
+146,benign,1184840,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,5,'Guy''s Hospital',Surgery,ASD repair,15.7826,15.7826,Consultion
+147,malignant,1185609,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,5,John Radcliffe Hospital,Surgery,ASD repair,16.7856,16.7856,CTScan
+148,benign,1185610,dead,Histological,0,User-User,Female,Right breast,Cluster4,0,9,Queen Elizabeth Hospital Birmingham,Surgery,ASD repair,16.7846,16.7846,Checkup
+149,benign,1187457,alive,Cytological,1,User-User,Female,Left breast,Cluster4,1,9,Manchester Royal Infirmary,Surgery,ASD repair,16.7826,16.7826,Payment
+150,malignant,1187805,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,5,'St George''s Hospital',Surgery,ASD repair,17.7856,17.7856,Mrscan
+151,benign,1188472,alive,Cytological,0,User-User,Male,Left breast,Cluster4,0,9,Liverpool Heart and Chest Hospital,Surgery,ASD repair,15.7856,15.7856,Pharmacy
+152,malignant,1189266,dead,Cytological,1,User-Item,Female,Left breast,Cluster4,0,7,Northern General Hospital,Surgery,ASD repair,15.7846,15.7846,Consultion
+153,malignant,1189286,alive,Histological,2,Interpersonal,Female,Left breast,Cluster4,2,5,St Marys Hospital,Surgery,ASD repair,15.7826,15.7826,CTScan
+154,benign,1190394,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,5,Nottingham City Hospital,Surgery,ASD repair,16.7856,16.7856,Checkup
+155,benign,1190485,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,9,'King''s College Hospital',Surgery,ASD repair,16.7846,16.7846,Payment
+156,malignant,1192325,dead,Cytological,2,User-Item,Female,Both breasts,Cluster4,2,8,Royal Sussex County Hospital,Surgery,ASD repair,16.7826,16.7826,Mrscan
+157,benign,1193091,alive,Cytological,2,User-User,Female,Left breast,Cluster4,2,9,North Staffordshire Hospital,Surgery,ASD repair,17.7856,17.7856,Pharmacy
+158,benign,1193210,alive,Cytological,0,User-User,Male,Right breast,Cluster1,0,9,Hammersmith Hospital,Surgery,ASD repair,17.7846,17.7846,Consultion
+159,benign,1193683,alive,Histological,0,User-User,Female,Both breasts,Cluster1,0,9,National,Surgery,Atrioventricular septal defect (complete) repair,17.7826,17.7826,CTScan
+160,malignant,1196295,dead,Cytological,0,User-User,Female,Left breast,Cluster1,0,9,Great Ormond Street Hospital for Sick Children,Surgery,Atrioventricular septal defect (complete) repair,18.7856,18.7856,Checkup
+161,malignant,1196915,alive,Cytological,1,User-User,Male,Both breasts,Cluster1,0,9,Royal Brompton Hospital,Surgery,Atrioventricular septal defect (complete) repair,16.7856,16.7856,Payment
+162,benign,1197080,alive,Cytological,2,User-Item,Female,Left breast,Cluster1,2,5,'Royal Liverpool Children''s Hospital',Surgery,Atrioventricular septal defect (complete) repair,16.7846,16.7846,Mrscan
+163,benign,1197270,alive,Cytological,3,User-Item,Female,Right breast,Cluster1,3,7,Freeman Hospital,Surgery,Atrioventricular septal defect (complete) repair,16.7826,16.7826,Pharmacy
+164,benign,1197440,dead,Histological,1,Interpersonal,Female,Right breast,Cluster1,1,5,'Guy''s Hospital',Surgery,Atrioventricular septal defect (complete) repair,17.7856,17.7856,Consultion
+165,benign,1197510,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,Yorkshire Heart Centre,Surgery,Atrioventricular septal defect (complete) repair,17.7846,17.7846,CTScan
+166,benign,1197979,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster1,1,5,Wessex Cardiothoracic Centre Southampton,Surgery,Atrioventricular septal defect (complete) repair,17.7826,17.7826,Checkup
+167,malignant,1197993,alive,Cytological,2,User-Item,Male,Left breast,Cluster1,2,7,Birmingham Childrens Hospital,Surgery,Atrioventricular septal defect (complete) repair,18.7856,18.7856,Payment
+168,malignant,1198128,dead,Cytological,1,Interpersonal,Female,Left breast,Cluster1,1,5,'Bristol Children''s Hospital',Surgery,Atrioventricular septal defect (complete) repair,18.7846,18.7846,Mrscan
+169,benign,1198641,alive,Cytological,4,Interpersonal,Female,Left breast,Cluster1,1,5,John Radcliffe Hospital,Surgery,Atrioventricular septal defect (complete) repair,18.7826,18.7826,Pharmacy
+170,benign,1199219,alive,Histological,3,Interpersonal,Female,Right breast,Cluster1,0,5,Glenfield Hospital,Surgery,Atrioventricular septal defect (complete) repair,19.7856,19.7856,Consultion
+171,benign,1199731,alive,Cytological,2,User-Item,Female,Right breast,Cluster1,0,8,Queen Elizabeth Hospital Birmingham,Surgery,Atrioventricular septal defect (complete) repair,17.7856,17.7856,CTScan
+172,benign,1199983,dead,Cytological,11,Interpersonal,Female,Both breasts,Cluster1,11,5,National,Surgery,Atrioventricular septal defect (partial) repair,17.7846,17.7846,Checkup
+173,benign,1200772,alive,Cytological,2,User-User,Female,Left breast,Cluster1,0,9,Birmingham Childrens Hospital,Surgery,Atrioventricular septal defect (partial) repair,17.7826,17.7826,Payment
+174,malignant,1200847,alive,Cytological,5,User-User,Male,Right breast,Cluster1,1,9,Great Ormond Street Hospital for Sick Children,Surgery,Atrioventricular septal defect (partial) repair,18.7856,18.7856,Mrscan
+175,malignant,1200892,alive,Histological,3,Interpersonal,Female,Both breasts,Cluster1,0,5,Royal Brompton Hospital,Surgery,Atrioventricular septal defect (partial) repair,18.7846,18.7846,Pharmacy
+176,malignant,1200952,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,'Guy''s Hospital',Surgery,Atrioventricular septal defect (partial) repair,18.7826,18.7826,Consultion
+177,benign,1201834,alive,Cytological,3,Interpersonal,Male,Both breasts,Cluster1,0,5,'Bristol Children''s Hospital',Surgery,Atrioventricular septal defect (partial) repair,19.7856,19.7856,Mrscan
+178,malignant,1201936,alive,Cytological,3,User-User,Female,Left breast,Cluster1,0,9,'Royal Liverpool Children''s Hospital',Surgery,Atrioventricular septal defect (partial) repair,19.7846,19.7846,Pharmacy
+179,benign,1202125,alive,Cytological,3,User-User,Female,Right breast,Cluster1,0,6,Freeman Hospital,Surgery,Atrioventricular septal defect (partial) repair,19.7826,19.7826,Consultion
+180,malignant,1202812,dead,Cytological,3,Interpersonal,Female,Right breast,Cluster1,0,6,Wessex Cardiothoracic Centre Southampton,Surgery,Atrioventricular septal defect (partial) repair,20.7856,20.7856,CTScan
+181,benign,1203096,alive,Histological,3,User-User,Female,Left breast,Cluster1,0,8,Yorkshire Heart Centre,Surgery,Atrioventricular septal defect (partial) repair,18.7856,18.7856,Checkup
+182,benign,1204242,alive,Cytological,3,User-Item,Female,Left breast,Cluster1,0,8,Glenfield Hospital,Surgery,Atrioventricular septal defect (partial) repair,18.7846,18.7846,Payment
+183,benign,1204898,alive,Cytological,3,Interpersonal,Male,Left breast,Cluster1,0,7,University College Hospital London,Surgery,Atrioventricular septal defect (partial) repair,18.7826,18.7826,Mrscan
+184,malignant,1205138,dead,Cytological,4,User-Item,Female,Left breast,Cluster2,0,5,Manchester Royal Infirmary,Surgery,Atrioventricular septal defect (partial) repair,19.7856,19.7856,Pharmacy
+185,malignant,1205579,alive,Cytological,3,User-User,Female,Left breast,Cluster2,0,6,Queen Elizabeth Hospital Birmingham,Surgery,Atrioventricular septal defect (partial) repair,19.7846,19.7846,Consultion
+186,benign,1206089,alive,Histological,1,User-Item,Female,Right breast,Cluster2,0,7,John Radcliffe Hospital,Surgery,Atrioventricular septal defect (partial) repair,19.7826,19.7826,CTScan
+187,malignant,1206695,alive,Cytological,0,User-User,Female,Right breast,Cluster2,0,5,'King''s College Hospital',Surgery,Atrioventricular septal defect (partial) repair,20.7856,20.7856,Checkup
+188,malignant,1206841,dead,Cytological,0,User-User,Female,Both breasts,Cluster2,0,7,Royal Sussex County Hospital,Surgery,Atrioventricular septal defect (partial) repair,20.7846,20.7846,Payment
+189,malignant,1207986,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,7,National,Surgery,Atrioventricular septal defect and tetralogy repair,20.7826,20.7826,Mrscan
+190,benign,1208301,alive,Cytological,25,User-User,Male,Right breast,Cluster2,25,8,'Guy''s Hospital',Surgery,Atrioventricular septal defect and tetralogy repair,21.7856,21.7856,Pharmacy
+191,malignant,1210963,alive,Cytological,2,User-User,Female,Both breasts,Cluster2,1,8,'Royal Liverpool Children''s Hospital',Surgery,Atrioventricular septal defect and tetralogy repair,19.7856,19.7856,Consultion
+192,malignant,1211202,dead,Histological,2,User-Item,Female,Left breast,Cluster2,0,7,Birmingham Childrens Hospital,Surgery,Atrioventricular septal defect and tetralogy repair,19.7846,19.7846,CTScan
+193,benign,1212232,alive,Cytological,0,User-Item,Male,Both breasts,Cluster2,0,7,'Bristol Children''s Hospital',Surgery,Atrioventricular septal defect and tetralogy repair,19.7826,19.7826,Checkup
+194,benign,1212251,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,7,Freeman Hospital,Surgery,Atrioventricular septal defect and tetralogy repair,20.7856,20.7856,Payment
+195,benign,1212422,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,6,Glenfield Hospital,Surgery,Atrioventricular septal defect and tetralogy repair,20.7846,20.7846,Mrscan
+196,benign,1212422,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,5,Royal Brompton Hospital,Surgery,Atrioventricular septal defect and tetralogy repair,20.7826,20.7826,Pharmacy
+197,benign,1213375,alive,Histological,0,User-Item,Female,Left breast,Cluster2,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Atrioventricular septal defect and tetralogy repair,21.7856,21.7856,Consultion
+198,benign,1213383,alive,Cytological,3,Interpersonal,Female,Left breast,Cluster2,1,7,National,Surgery,Bidirectional cavopulmonary shunt,21.7846,21.7846,Mrscan
+199,benign,1214092,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster2,0,5,Birmingham Childrens Hospital,Surgery,Bidirectional cavopulmonary shunt,21.7826,21.7826,Pharmacy
+200,benign,1214556,dead,Cytological,1,Interpersonal,Female,Left breast,Cluster2,1,7,'Guy''s Hospital',Surgery,Bidirectional cavopulmonary shunt,22.7856,22.7856,Consultion
+201,malignant,1214966,alive,Cytological,0,User-Item,Male,Both breasts,Cluster2,0,5,Great Ormond Street Hospital for Sick Children,Surgery,Bidirectional cavopulmonary shunt,20.7856,20.7856,CTScan
+202,malignant,1216694,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,7,Yorkshire Heart Centre,Surgery,Bidirectional cavopulmonary shunt,20.7846,20.7846,Checkup
+203,benign,1216947,alive,Histological,0,User-User,Female,Right breast,Cluster2,0,7,'Royal Liverpool Children''s Hospital',Surgery,Bidirectional cavopulmonary shunt,20.7826,20.7826,Payment
+204,benign,1217051,dead,Cytological,1,User-User,Female,Right breast,Cluster2,0,6,Royal Brompton Hospital,Surgery,Bidirectional cavopulmonary shunt,21.7856,21.7856,Mrscan
+205,benign,1217264,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,6,'Bristol Children''s Hospital',Surgery,Bidirectional cavopulmonary shunt,21.7846,21.7846,Pharmacy
+206,malignant,1218105,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,8,Freeman Hospital,Surgery,Bidirectional cavopulmonary shunt,21.7826,21.7826,Consultion
+207,malignant,1218741,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster2,0,8,Wessex Cardiothoracic Centre Southampton,Surgery,Bidirectional cavopulmonary shunt,22.7856,22.7856,CTScan
+208,benign,1218860,dead,Histological,0,User-User,Female,Left breast,Cluster2,0,7,Glenfield Hospital,Surgery,Bidirectional cavopulmonary shunt,22.7846,22.7846,Checkup
+209,benign,1218860,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,5,John Radcliffe Hospital,Surgery,Bidirectional cavopulmonary shunt,22.7826,22.7826,Payment
+210,benign,1219406,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,6,Queen Elizabeth Hospital Birmingham,Surgery,Bidirectional cavopulmonary shunt,23.7856,23.7856,Mrscan
+211,malignant,1219525,alive,Cytological,1,User-User,Female,Right breast,Cluster2,0,7,National,Surgery,Cor triatriatum repair,21.7856,21.7856,Pharmacy
+212,malignant,1219859,dead,Cytological,24,User-Item,Female,Both breasts,Cluster2,20,5,'Guy''s Hospital',Surgery,Cor triatriatum repair,21.7846,21.7846,Consultion
+213,benign,1220330,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,7,'Bristol Children''s Hospital',Surgery,Cor triatriatum repair,21.7826,21.7826,CTScan
+214,malignant,1221863,alive,Histological,0,User-Item,Male,Right breast,Cluster2,0,7,Yorkshire Heart Centre,Surgery,Cor triatriatum repair,22.7856,22.7856,Checkup
+215,malignant,1222047,alive,Cytological,0,User-User,Female,Both breasts,Cluster2, and offers g...",8,Birmingham Childrens Hospital,Surgery,Cor triatriatum repair,22.7846,22.7846,Payment
+216,malignant,1222936,dead,Cytological,1,User-Item,Female,Left breast,Cluster2,1,8,'Royal Liverpool Children''s Hospital',Surgery,Cor triatriatum repair,22.7826,22.7826,Mrscan
+217,benign,1223282,alive,Cytological,0,User-User,Male,Both breasts,Cluster2,0,7,Royal Brompton Hospital,Surgery,Cor triatriatum repair,23.7856,23.7856,Pharmacy
+218,benign,1223426,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,7,John Radcliffe Hospital,Surgery,Cor triatriatum repair,23.7846,23.7846,Consultion
+219,malignant,1223793,alive,Histological,0,User-User,Female,Right breast,Cluster2,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Cor triatriatum repair,23.7826,23.7826,Mrscan
+220,benign,1223967,dead,Cytological,0,User-User,Female,Right breast,Cluster2,0,7,National,Surgery,Fontan procedure,24.7856,24.7856,Pharmacy
+221,benign,1224329,alive,Cytological,4,User-User,Female,Left breast,Cluster2,4,6,Birmingham Childrens Hospital,Surgery,Fontan procedure,22.7856,22.7856,Consultion
+222,malignant,1225799,alive,Cytological,4,User-Item,Female,Left breast,Cluster2,4,5,Great Ormond Street Hospital for Sick Children,Surgery,Fontan procedure,22.7846,22.7846,CTScan
+223,malignant,1226012,alive,Cytological,0,User-Item,Male,Left breast,Cluster2,0,7,'Guy''s Hospital',Surgery,Fontan procedure,22.7826,22.7826,Checkup
+224,malignant,1226612,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,7,'Royal Liverpool Children''s Hospital',Surgery,Fontan procedure,23.7856,23.7856,Payment
+225,malignant,1227210,alive,Histological,0,Interpersonal,Female,Left breast,Cluster2,0,5,Freeman Hospital,Surgery,Fontan procedure,23.7846,23.7846,Mrscan
+226,benign,1227244,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,7,Royal Brompton Hospital,Surgery,Fontan procedure,23.7826,23.7826,Pharmacy
+227,malignant,1227481,alive,Cytological,0,User-Item,Female,Right breast,Cluster2,0,5,Yorkshire Heart Centre,Surgery,Fontan procedure,24.7856,24.7856,Consultion
+228,malignant,1228152,dead,Cytological,2,Interpersonal,Female,Both breasts,Cluster1,2,7,Wessex Cardiothoracic Centre Southampton,Surgery,Fontan procedure,24.7846,24.7846,CTScan
+229,benign,1228311,alive,Cytological,22,Interpersonal,Female,Left breast,Cluster1,14,7,'Bristol Children''s Hospital',Surgery,Fontan procedure,24.7826,24.7826,Checkup
+230,malignant,1230175,alive,Histological,0,Interpersonal,Male,Right breast,Cluster1,0,6,Glenfield Hospital,Surgery,Fontan procedure,25.7856,25.7856,Payment
+231,malignant,1230688,alive,Cytological,0,User-Item,Female,Both breasts,Cluster1,0,6,Queen Elizabeth Hospital Birmingham,Surgery,Fontan procedure,23.7856,23.7856,Mrscan
+232,malignant,1231387,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,8,John Radcliffe Hospital,Surgery,Fontan procedure,23.7846,23.7846,Pharmacy
+233,benign,1231706,alive,Cytological,0,User-User,Male,Both breasts,Cluster1,0,8,National,Surgery,Heart Transplant,23.7826,23.7826,Consultion
+234,malignant,1232225,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Heart Transplant,24.7856,24.7856,CTScan
+235,benign,1236043,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,5,Freeman Hospital,Surgery,Heart Transplant,24.7846,24.7846,Checkup
+236,benign,1241232,dead,Histological,0,Interpersonal,Female,Right breast,Cluster1,0,6,National,Surgery,Interrupted aortic arch repair,24.7826,24.7826,Payment
+237,malignant,1241559,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,7,Yorkshire Heart Centre,Surgery,Interrupted aortic arch repair,25.7856,25.7856,Mrscan
+238,malignant,1241679,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,5,Great Ormond Street Hospital for Sick Children,Surgery,Interrupted aortic arch repair,25.7846,25.7846,Pharmacy
+239,malignant,1242364,alive,Cytological,0,User-User,Male,Left breast,Cluster1,0,7,John Radcliffe Hospital,Surgery,Interrupted aortic arch repair,25.7826,25.7826,Consultion
+240,malignant,1243256,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,7,'Royal Liverpool Children''s Hospital',Surgery,Interrupted aortic arch repair,26.7856,26.7856,Mrscan
+241,benign,1270479,alive,Histological,0,User-User,Female,Left breast,Cluster1,0,7,'Bristol Children''s Hospital',Surgery,Interrupted aortic arch repair,24.7856,24.7856,Pharmacy
+242,benign,1276091,alive,Cytological,0,User-Item,Female,Right breast,Cluster1,0,6,Birmingham Childrens Hospital,Surgery,Interrupted aortic arch repair,24.7846,24.7846,Consultion
+243,benign,1277018,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,5,Freeman Hospital,Surgery,Interrupted aortic arch repair,24.7826,24.7826,CTScan
+244,benign,128059,dead,Cytological,0,User-Item,Female,Both breasts,Cluster1,0,7,'Guy''s Hospital',Surgery,Interrupted aortic arch repair,25.7856,25.7856,Checkup
+245,benign,1285531,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Interrupted aortic arch repair,25.7846,25.7846,Payment
+246,benign,1287775,alive,Cytological,0,User-Item,Male,Right breast,Cluster1,0,5,Royal Brompton Hospital,Surgery,Interrupted aortic arch repair,25.7826,25.7826,Mrscan
+247,malignant,144888,alive,Histological,0,User-User,Female,Both breasts,Cluster1,0,7,Glenfield Hospital,Surgery,Interrupted aortic arch repair,26.7856,26.7856,Pharmacy
+248,malignant,145447,dead,Cytological,0,User-User,Female,Left breast,Cluster1,0,5,Manchester Royal Infirmary,Surgery,Interrupted aortic arch repair,26.7846,26.7846,Consultion
+249,benign,167528,alive,Cytological,0,User-User,Male,Both breasts,Cluster1,0,7,National,Surgery,Isolated coarctation repair,26.7826,26.7826,CTScan
+250,benign,169356,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,Yorkshire Heart Centre,Surgery,Isolated coarctation repair,27.7856,27.7856,Checkup
+251,benign,183913,alive,Cytological,11,User-User,Female,Right breast,Cluster1,10,6,'Guy''s Hospital',Surgery,Isolated coarctation repair,25.7856,25.7856,Payment
+252,malignant,191250,dead,Histological,0,User-Item,Female,Right breast,Cluster3,0,6,Royal Brompton Hospital,Surgery,Isolated coarctation repair,25.7846,25.7846,Mrscan
+253,benign,1017023,alive,Cytological,0,User-Item,Female,Left breast,Cluster3,0,8,'Bristol Children''s Hospital',Surgery,Isolated coarctation repair,25.7826,25.7826,Pharmacy
+254,malignant,1100524,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,8,Great Ormond Street Hospital for Sick Children,Surgery,Isolated coarctation repair,26.7856,26.7856,Consultion
+255,malignant,1116116,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster3,0,7,'Royal Liverpool Children''s Hospital',Surgery,Isolated coarctation repair,26.7846,26.7846,CTScan
+256,malignant,1168736,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,5,Birmingham Childrens Hospital,Surgery,Isolated coarctation repair,26.7826,26.7826,Checkup
+257,benign,1182404,alive,Cytological,0,User-Item,Female,Left breast,Cluster3,0,6,Freeman Hospital,Surgery,Isolated coarctation repair,27.7856,27.7856,Payment
+258,benign,1182404,alive,Histological,0,Interpersonal,Female,Right breast,Cluster3,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Isolated coarctation repair,27.7846,27.7846,Mrscan
+259,benign,1198641,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster3,0,5,Glenfield Hospital,Surgery,Isolated coarctation repair,27.7826,27.7826,Pharmacy
+260,benign,242970,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster3,0,7,John Radcliffe Hospital,Surgery,Isolated coarctation repair,28.7856,28.7856,Consultion
+261,malignant,255644,alive,Cytological,1,User-Item,Female,Left breast,Cluster3,1,7,University College Hospital London,Surgery,Isolated coarctation repair,26.7856,26.7856,Mrscan
+262,malignant,263538,alive,Cytological,0,Interpersonal,Male,Right breast,Cluster3,0,8,Liverpool Heart and Chest Hospital,Surgery,Isolated coarctation repair,26.7846,26.7846,Pharmacy
+263,malignant,274137,alive,Histological,0,User-User,Female,Both breasts,Cluster3,0,8,Manchester Royal Infirmary,Surgery,Isolated coarctation repair,26.7826,26.7826,Consultion
+264,malignant,303213,dead,Cytological,0,User-User,Female,Left breast,Cluster3,0,7,National,Surgery,Isolated Pulmonary artery band,27.7856,27.7856,CTScan
+265,malignant,314428,alive,Cytological,0,Interpersonal,Male,Both breasts,Cluster3,0,7,Birmingham Childrens Hospital,Surgery,Isolated Pulmonary artery band,27.7846,27.7846,Checkup
+266,benign,1182404,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Isolated Pulmonary artery band,27.7826,27.7826,Payment
+267,malignant,1198641,alive,Cytological,5,Interpersonal,Female,Right breast,Cluster3,5,7,Royal Brompton Hospital,Surgery,Isolated Pulmonary artery band,28.7856,28.7856,Mrscan
+268,malignant,320675,dead,Cytological,0,User-User,Female,Right breast,Cluster3,0,8,Yorkshire Heart Centre,Surgery,Isolated Pulmonary artery band,28.7846,28.7846,Pharmacy
+269,malignant,324427,alive,Histological,0,User-User,Female,Left breast,Cluster3,0,9,'Royal Liverpool Children''s Hospital',Surgery,Isolated Pulmonary artery band,28.7826,28.7826,Consultion
+270,benign,385103,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster3,0,7,Freeman Hospital,Surgery,Isolated Pulmonary artery band,29.7856,29.7856,CTScan
+271,malignant,390840,alive,Cytological,0,User-User,Male,Left breast,Cluster3,0,7,'Bristol Children''s Hospital',Surgery,Isolated Pulmonary artery band,27.7856,27.7856,Checkup
+272,benign,411453,dead,Cytological,0,User-Item,Female,Left breast,Cluster3,0,6,Glenfield Hospital,Surgery,Isolated Pulmonary artery band,27.7846,27.7846,Payment
+273,malignant,320675,alive,Cytological,0,Interpersonal,Male,Both breasts,Cluster3,0,5,'Guy''s Hospital',Surgery,Isolated Pulmonary artery band,27.7826,27.7826,Mrscan
+274,malignant,428903,alive,Histological,0,User-Item,Female,Left breast,Cluster3,0,7,John Radcliffe Hospital,Surgery,Isolated Pulmonary artery band,28.7856,28.7856,Pharmacy
+275,benign,431495,alive,Cytological,0,User-User,Female,Right breast,Cluster3,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Isolated Pulmonary artery band,28.7846,28.7846,Consultion
+276,benign,432809,dead,Cytological,1,User-Item,Female,Right breast,Cluster3,1,5,National,Surgery,Mitral valve replacement,28.7826,28.7826,CTScan
+277,benign,434518,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,7,'Bristol Children''s Hospital',Surgery,Mitral valve replacement,29.7856,29.7856,Checkup
+278,benign,452264,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,5,Freeman Hospital,Surgery,Mitral valve replacement,29.7846,29.7846,Payment
+279,benign,456282,alive,Cytological,0,User-User,Male,Left breast,Cluster3,0,7,Yorkshire Heart Centre,Surgery,Mitral valve replacement,29.7826,29.7826,Mrscan
+280,malignant,476903,dead,Histological,9,User-User,Female,Left breast,Cluster3,9,7,Royal Brompton Hospital,Surgery,Mitral valve replacement,30.7856,30.7856,Pharmacy
+281,benign,486283,alive,Cytological,0,User-User,Female,Left breast,Cluster3,0,6,Great Ormond Street Hospital for Sick Children,Surgery,Mitral valve replacement,28.7856,28.7856,Consultion
+282,benign,486662,alive,Cytological,0,User-Item,Female,Right breast,Cluster3,0,6,Birmingham Childrens Hospital,Surgery,Mitral valve replacement,28.7846,28.7846,Checkup
+283,malignant,488173,alive,Cytological,0,User-Item,Female,Right breast,Cluster3,0,8,Glenfield Hospital,Surgery,Mitral valve replacement,28.7826,28.7826,Payment
+284,malignant,492268,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster3,0,8,'Guy''s Hospital',Surgery,Mitral valve replacement,29.7856,29.7856,Mrscan
+285,malignant,508234,alive,Histological,0,Interpersonal,Female,Left breast,Cluster3,0,7,Queen Elizabeth Hospital Birmingham,Surgery,Mitral valve replacement,29.7846,29.7846,Pharmacy
+286,malignant,527363,alive,Cytological,0,Interpersonal,Male,Right breast,Cluster3,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Mitral valve replacement,29.7826,29.7826,Consultion
+287,malignant,529329,alive,Cytological,0,User-User,Female,Both breasts,Cluster3,0,6,'Royal Liverpool Children''s Hospital',Surgery,Mitral valve replacement,30.7856,30.7856,CTScan
+288,benign,535331,dead,Cytological,0,User-Item,Female,Left breast,Cluster3,0,7,John Radcliffe Hospital,Surgery,Mitral valve replacement,30.7846,30.7846,Checkup
+289,malignant,543558,alive,Cytological,0,Interpersonal,Male,Both breasts,Cluster4,0,5,Manchester Royal Infirmary,Surgery,Mitral valve replacement,30.7826,30.7826,Payment
+290,malignant,555977,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,University College Hospital London,Surgery,Mitral valve replacement,31.7856,31.7856,Mrscan
+291,benign,560680,alive,Histological,0,User-User,Female,Right breast,Cluster4,0,7,'St George''s Hospital',Surgery,Mitral valve replacement,29.7856,29.7856,Pharmacy
+292,benign,561477,dead,Cytological,0,User-Item,Female,Right breast,Cluster4,0,8,Northern General Hospital,Surgery,Mitral valve replacement,29.7846,29.7846,Consultion
+293,malignant,563649,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,8,Royal Sussex County Hospital,Surgery,Mitral valve replacement,29.7826,29.7826,CTScan
+294,malignant,601265,alive,Cytological,1,User-User,Female,Left breast,Cluster4,0,7,National,Surgery,Multiple VSD Closure,30.7856,30.7856,Checkup
+295,benign,606140,alive,Cytological,0,User-User,Male,Left breast,Cluster4,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Multiple VSD Closure,30.7846,30.7846,Payment
+296,malignant,606722,dead,Histological,2,User-User,Female,Left breast,Cluster4,2,7,Birmingham Childrens Hospital,Surgery,Multiple VSD Closure,30.7826,30.7826,Mrscan
+297,benign,616240,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,7,'Royal Liverpool Children''s Hospital',Surgery,Multiple VSD Closure,31.7856,31.7856,Pharmacy
+298,benign,61634,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,8,Glenfield Hospital,Surgery,Multiple VSD Closure,31.7846,31.7846,Consultion
+299,benign,625201,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,9,Yorkshire Heart Centre,Surgery,Multiple VSD Closure,31.7826,31.7826,CTScan
+300,malignant,63375,dead,Cytological,5,Interpersonal,Female,Both breasts,Cluster4,5,7,Royal Brompton Hospital,Surgery,Multiple VSD Closure,32.7856,32.7856,Checkup
+301,malignant,635844,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,'Guy''s Hospital',Surgery,Multiple VSD Closure,30.7856,30.7856,Payment
+302,benign,636130,alive,Histological,1,Interpersonal,Male,Right breast,Cluster4,1,6,National,Surgery,Norwood procedure (Stage 1),30.7846,30.7846,Mrscan
+303,malignant,640744,alive,Cytological,0,User-Item,Female,Both breasts,Cluster4,0,5,Birmingham Childrens Hospital,Surgery,Norwood procedure (Stage 1),30.7826,30.7826,Pharmacy
+304,benign,646904,dead,Cytological,1,Interpersonal,Female,Left breast,Cluster4,1,7,'Guy''s Hospital',Surgery,Norwood procedure (Stage 1),31.7856,31.7856,Consultion
+305,malignant,653777,alive,Cytological,1,Interpersonal,Male,Both breasts,Cluster4,1,7,Great Ormond Street Hospital for Sick Children,Surgery,Norwood procedure (Stage 1),31.7846,31.7846,CTScan
+306,malignant,659642,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster4,2,5,'Royal Liverpool Children''s Hospital',Surgery,Norwood procedure (Stage 1),31.7826,31.7826,Checkup
+307,benign,666090,alive,Histological,1,User-Item,Female,Right breast,Cluster4,1,7,Freeman Hospital,Surgery,Norwood procedure (Stage 1),32.7856,32.7856,Payment
+308,benign,666942,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Norwood procedure (Stage 1),32.7846,32.7846,Mrscan
+309,malignant,667204,alive,Cytological,5,User-User,Female,Left breast,Cluster4,5,7,'Bristol Children''s Hospital',Surgery,Norwood procedure (Stage 1),32.7826,32.7826,Pharmacy
+310,benign,673637,alive,Cytological,25,User-User,Female,Left breast,Cluster4,22,7,Royal Brompton Hospital,Surgery,Norwood procedure (Stage 1),33.7856,33.7856,Consultion
+311,benign,684955,alive,Cytological,3,Interpersonal,Male,Left breast,Cluster4,3,6,Glenfield Hospital,Surgery,Norwood procedure (Stage 1),31.7856,31.7856,CTScan
+312,benign,688033,dead,Cytological,4,Interpersonal,Female,Left breast,Cluster4,4,6,Yorkshire Heart Centre,Surgery,Norwood procedure (Stage 1),31.7846,31.7846,Checkup
+313,malignant,691628,alive,Histological,0,Interpersonal,Female,Left breast,Cluster4,0,8,National,Surgery,PDA ligation (surgical),31.7826,31.7826,Payment
+314,benign,693702,alive,Cytological,6,User-User,Female,Right breast,Cluster4,4,8,Great Ormond Street Hospital for Sick Children,Surgery,PDA ligation (surgical),32.7856,32.7856,Mrscan
+315,benign,704097,alive,Cytological,0,User-User,Female,Right breast,Cluster1,0,7,'Guy''s Hospital',Surgery,PDA ligation (surgical),32.7846,32.7846,Pharmacy
+316,benign,704168,dead,Cytological,2,Interpersonal,Female,Both breasts,Cluster1,1,5,'Royal Liverpool Children''s Hospital',Surgery,PDA ligation (surgical),32.7826,32.7826,Consultion
+317,malignant,706426,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,6,Wessex Cardiothoracic Centre Southampton,Surgery,PDA ligation (surgical),33.7856,33.7856,Mrscan
+318,malignant,709287,alive,Histological,0,User-Item,Male,Right breast,Cluster1,0,7,'Bristol Children''s Hospital',Surgery,PDA ligation (surgical),33.7846,33.7846,Pharmacy
+319,benign,718641,alive,Cytological,0,Interpersonal,Female,Both breasts,Cluster1,0,5,Birmingham Childrens Hospital,Surgery,PDA ligation (surgical),33.7826,33.7826,Consultion
+320,benign,721482,dead,Cytological,0,User-Item,Female,Left breast,Cluster3,0,7,Freeman Hospital,Surgery,PDA ligation (surgical),34.7856,34.7856,CTScan
+321,malignant,730881,alive,Cytological,1,User-User,Male,Both breasts,Cluster3,1,7,Royal Brompton Hospital,Surgery,PDA ligation (surgical),32.7856,32.7856,Checkup
+322,benign,733639,alive,Cytological,0,User-Item,Female,Left breast,Cluster3,0,8,Glenfield Hospital,Surgery,PDA ligation (surgical),32.7846,32.7846,Payment
+323,benign,733639,alive,Cytological,1,User-User,Female,Right breast,Cluster3,1,8,Yorkshire Heart Centre,Surgery,PDA ligation (surgical),32.7826,32.7826,Mrscan
+324,malignant,733823,dead,Histological,0,User-User,Female,Right breast,Cluster3,0,7,John Radcliffe Hospital,Surgery,PDA ligation (surgical),33.7856,33.7856,Pharmacy
+325,benign,740492,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,7,National,Surgery,Pulmonary atresia VSD repair,33.7846,33.7846,Consultion
+326,benign,743348,alive,Cytological,2,User-User,Female,Left breast,Cluster2,1,7,Birmingham Childrens Hospital,Surgery,Pulmonary atresia VSD repair,33.7826,33.7826,CTScan
+327,malignant,752904,alive,Cytological,0,User-User,Male,Left breast,Cluster2,0,7,Freeman Hospital,Surgery,Pulmonary atresia VSD repair,34.7856,34.7856,Checkup
+328,benign,756136,dead,Cytological,0,User-Item,Female,Left breast,Cluster2,0,8,'Guy''s Hospital',Surgery,Pulmonary atresia VSD repair,34.7846,34.7846,Payment
+329,malignant,760001,alive,Histological,0,User-Item,Female,Left breast,Cluster2,0,9,Yorkshire Heart Centre,Surgery,Pulmonary atresia VSD repair,34.7826,34.7826,Mrscan
+330,malignant,760239,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,6,Great Ormond Street Hospital for Sick Children,Surgery,Pulmonary atresia VSD repair,35.7856,35.7856,Pharmacy
+331,malignant,76389,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,7,'Bristol Children''s Hospital',Surgery,Pulmonary atresia VSD repair,33.7856,33.7856,Consultion
+332,benign,764974,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster1,0,5,Wessex Cardiothoracic Centre Southampton,Surgery,Pulmonary atresia VSD repair,33.7846,33.7846,CTScan
+333,benign,770066,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Royal Brompton Hospital,Surgery,Pulmonary atresia VSD repair,33.7826,33.7826,Checkup
+334,malignant,785208,alive,Cytological,2,Interpersonal,Male,Right breast,Cluster1,1,7,Glenfield Hospital,Surgery,Pulmonary atresia VSD repair,34.7856,34.7856,Payment
+335,malignant,785615,alive,Histological,0,Interpersonal,Female,Both breasts,Cluster4,0,8,National,Surgery,Pulmonary valve replacement,34.7846,34.7846,Mrscan
+336,benign,792744,dead,Cytological,1,Interpersonal,Female,Left breast,Cluster4,1,8,Royal Brompton Hospital,Surgery,Pulmonary valve replacement,34.7826,34.7826,Pharmacy
+337,malignant,797327,alive,Cytological,0,User-Item,Male,Both breasts,Cluster4,0,7,Freeman Hospital,Surgery,Pulmonary valve replacement,35.7856,35.7856,Consultion
+338,benign,798429,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Queen Elizabeth Hospital Birmingham,Surgery,Pulmonary valve replacement,35.7846,35.7846,Mrscan
+339,benign,704097,alive,Cytological,4,User-User,Female,Right breast,Cluster4,2,7,'Bristol Children''s Hospital',Surgery,Pulmonary valve replacement,35.7826,35.7826,Pharmacy
+340,malignant,806423,dead,Histological,1,User-User,Female,Right breast,Cluster1,1,7,University College Hospital London,Surgery,Pulmonary valve replacement,36.7856,36.7856,Consultion
+341,malignant,809912,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,7,Yorkshire Heart Centre,Surgery,Pulmonary valve replacement,34.7856,34.7856,CTScan
+342,benign,810104,alive,Cytological,3,Interpersonal,Female,Left breast,Cluster1,2,7,Wessex Cardiothoracic Centre Southampton,Surgery,Pulmonary valve replacement,34.7846,34.7846,Checkup
+343,benign,814265,alive,Cytological,3,Interpersonal,Male,Left breast,Cluster4,1,6,'Guy''s Hospital',Surgery,Pulmonary valve replacement,34.7826,34.7826,Payment
+344,benign,814911,dead,Cytological,0,User-User,Female,Left breast,Cluster4,0,5,Glenfield Hospital,Surgery,Pulmonary valve replacement,35.7856,35.7856,Mrscan
+345,malignant,822829,alive,Cytological,0,User-User,Male,Both breasts,Cluster4,0,7,Manchester Royal Infirmary,Surgery,Pulmonary valve replacement,35.7846,35.7846,Pharmacy
+346,benign,826923,alive,Histological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Pulmonary valve replacement,35.7826,35.7826,Consultion
+347,benign,830690,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,5,Birmingham Childrens Hospital,Surgery,Pulmonary valve replacement,36.7856,36.7856,CTScan
+348,benign,831268,dead,Cytological,1,User-Item,Female,Right breast,Cluster4,1,7,John Radcliffe Hospital,Surgery,Pulmonary valve replacement,36.7846,36.7846,Checkup
+349,malignant,832226,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster4,1,5,'Royal Liverpool Children''s Hospital',Surgery,Pulmonary valve replacement,36.7826,36.7826,Payment
+350,malignant,832567,alive,Cytological,1,User-Item,Female,Left breast,Cluster4,1,7,Liverpool Heart and Chest Hospital,Surgery,Pulmonary valve replacement,37.7856,37.7856,Mrscan
+351,benign,836433,alive,Histological,0,User-User,Male,Left breast,Cluster4,0,7,National,Surgery,Rastelli procedure,35.7856,35.7856,Pharmacy
+352,benign,837082,dead,Cytological,0,User-Item,Female,Left breast,Cluster4,0,6,'Royal Liverpool Children''s Hospital',Surgery,Rastelli procedure,35.7846,35.7846,Consultion
+353,benign,846832,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,6,'Bristol Children''s Hospital',Surgery,Rastelli procedure,35.7826,35.7826,CTScan
+354,malignant,850831,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,8,Glenfield Hospital,Surgery,Rastelli procedure,36.7856,36.7856,Checkup
+355,benign,855524,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,8,Royal Brompton Hospital,Surgery,Rastelli procedure,36.7846,36.7846,Payment
+356,benign,857774,dead,Cytological,1,User-User,Female,Both breasts,Cluster4,1,7,Birmingham Childrens Hospital,Surgery,Rastelli procedure,36.7826,36.7826,Mrscan
+357,malignant,859164,alive,Histological,0,User-User,Female,Left breast,Cluster4,0,5,Freeman Hospital,Surgery,Rastelli procedure,37.7856,37.7856,Pharmacy
+358,malignant,859350,alive,Cytological,14,User-Item,Male,Right breast,Cluster4,12,6,Great Ormond Street Hospital for Sick Children,Surgery,Rastelli procedure,37.7846,37.7846,Consultion
+359,malignant,866325,alive,Cytological,51,User-Item,Female,Both breasts,Cluster4,38,7,Yorkshire Heart Centre,Surgery,Rastelli procedure,37.7826,37.7826,Mrscan
+360,malignant,873549,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,5,Queen Elizabeth Hospital Birmingham,Surgery,Rastelli procedure,38.7856,38.7856,Pharmacy
+361,malignant,877291,alive,Cytological,1,Interpersonal,Male,Both breasts,Cluster4,0,7,John Radcliffe Hospital,Surgery,Rastelli procedure,36.7856,36.7856,Consultion
+362,malignant,877943,alive,Histological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Rastelli procedure,36.7846,36.7846,CTScan
+363,benign,888169,alive,Cytological,1,User-Item,Female,Right breast,Cluster4,1,8,National,Surgery,Repair of total anomalous pulmonary venous drainage,36.7826,36.7826,Checkup
+364,benign,888523,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,8,'Royal Liverpool Children''s Hospital',Surgery,Repair of total anomalous pulmonary venous drainage,37.7856,37.7856,Payment
+365,benign,896404,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Birmingham Childrens Hospital,Surgery,Repair of total anomalous pulmonary venous drainage,37.7846,37.7846,Mrscan
+366,benign,897172,alive,Cytological,3,Interpersonal,Female,Left breast,Cluster4,1,7,Great Ormond Street Hospital for Sick Children,Surgery,Repair of total anomalous pulmonary venous drainage,37.7826,37.7826,Pharmacy
+367,malignant,95719,alive,Cytological,10,User-Item,Male,Left breast,Cluster1,8,7,'Guy''s Hospital',Surgery,Repair of total anomalous pulmonary venous drainage,38.7856,38.7856,Consultion
+368,malignant,160296,dead,Histological,0,Interpersonal,Female,Left breast,Cluster1,0,7,Freeman Hospital,Surgery,Repair of total anomalous pulmonary venous drainage,38.7846,38.7846,CTScan
+369,benign,342245,alive,Cytological,1,User-User,Female,Left breast,Cluster1,1,8,Royal Brompton Hospital,Surgery,Repair of total anomalous pulmonary venous drainage,38.7826,38.7826,Checkup
+370,benign,428598,alive,Cytological,2,User-User,Female,Right breast,Cluster1,1,9,'Bristol Children''s Hospital',Surgery,Repair of total anomalous pulmonary venous drainage,39.7856,39.7856,Payment
+371,benign,492561,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster3,0,8,Glenfield Hospital,Surgery,Repair of total anomalous pulmonary venous drainage,37.7856,37.7856,Mrscan
+372,benign,493452,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster3,0,8,Yorkshire Heart Centre,Surgery,Repair of total anomalous pulmonary venous drainage,37.7846,37.7846,Pharmacy
+373,benign,493452,alive,Histological,0,Interpersonal,Female,Left breast,Cluster3,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Repair of total anomalous pulmonary venous drainage,37.7826,37.7826,Consultion
+374,benign,521441,alive,Cytological,0,User-User,Male,Both breasts,Cluster1,0,5,John Radcliffe Hospital,Surgery,Repair of total anomalous pulmonary venous drainage,38.7856,38.7856,CTScan
+375,benign,560680,alive,Cytological,18,User-User,Female,Left breast,Cluster1,16,6,National,Surgery,Senning or Mustard procedure,38.7846,38.7846,Checkup
+376,benign,636437,dead,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,7,'Bristol Children''s Hospital',Surgery,Senning or Mustard procedure,38.7826,38.7826,Payment
+377,benign,640712,alive,Cytological,1,User-User,Female,Right breast,Cluster1,0,5,'Royal Liverpool Children''s Hospital',Surgery,Senning or Mustard procedure,39.7856,39.7856,Mrscan
+378,benign,654244,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Glenfield Hospital,Surgery,Senning or Mustard procedure,39.7846,39.7846,Pharmacy
+379,benign,657753,alive,Histological,0,Interpersonal,Female,Left breast,Cluster1,0,7,Yorkshire Heart Centre,Surgery,Senning or Mustard procedure,39.7826,39.7826,Consultion
+380,benign,685977,dead,Cytological,0,User-Item,Male,Left breast,Cluster1,0,8,Wessex Cardiothoracic Centre Southampton,Surgery,Senning or Mustard procedure,40.7856,40.7856,Mrscan
+381,benign,805448,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,8,National,Surgery,Subvalvar aortic stenosis repair,38.7856,38.7856,Pharmacy
+382,malignant,846423,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Great Ormond Street Hospital for Sick Children,Surgery,Subvalvar aortic stenosis repair,38.7846,38.7846,Consultion
+383,benign,1002504,alive,Cytological,1,User-User,Female,Right breast,Cluster1,0,7,Royal Brompton Hospital,Surgery,Subvalvar aortic stenosis repair,38.7826,38.7826,CTScan
+384,benign,1022257,dead,Histological,2,User-User,Female,Right breast,Cluster1,1,6,Birmingham Childrens Hospital,Surgery,Subvalvar aortic stenosis repair,39.7856,39.7856,Checkup
+385,benign,1026122,alive,Cytological,0,User-User,Female,Both breasts,Cluster1,0,5,'Guy''s Hospital',Surgery,Subvalvar aortic stenosis repair,39.7846,39.7846,Payment
+386,benign,1071084,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,'Royal Liverpool Children''s Hospital',Surgery,Subvalvar aortic stenosis repair,39.7826,39.7826,Mrscan
+387,malignant,1080233,alive,Cytological,0,User-User,Male,Right breast,Cluster1,0,7,'Bristol Children''s Hospital',Surgery,Subvalvar aortic stenosis repair,40.7856,40.7856,Pharmacy
+388,benign,1114570,dead,Cytological,2,User-Item,Female,Both breasts,Cluster1,1,5,Wessex Cardiothoracic Centre Southampton,Surgery,Subvalvar aortic stenosis repair,40.7846,40.7846,Consultion
+389,benign,1114570,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Yorkshire Heart Centre,Surgery,Subvalvar aortic stenosis repair,40.7826,40.7826,CTScan
+390,benign,1116715,alive,Histological,0,Interpersonal,Male,Both breasts,Cluster1,0,5,Freeman Hospital,Surgery,Subvalvar aortic stenosis repair,41.7856,41.7856,Checkup
+391,benign,1131411,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,7,Glenfield Hospital,Surgery,Subvalvar aortic stenosis repair,39.7856,39.7856,Payment
+392,malignant,1151734,dead,Cytological,32,Interpersonal,Female,Right breast,Cluster1,27,7,John Radcliffe Hospital,Surgery,Subvalvar aortic stenosis repair,39.7846,39.7846,Mrscan
+393,benign,1156017,alive,Cytological,0,User-Item,Female,Right breast,Cluster1,0,6,Manchester Royal Infirmary,Surgery,Subvalvar aortic stenosis repair,39.7826,39.7826,Pharmacy
+394,benign,1158247,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster1,2,6,Queen Elizabeth Hospital Birmingham,Surgery,Subvalvar aortic stenosis repair,40.7856,40.7856,Consultion
+395,benign,1158405,alive,Histological,0,Interpersonal,Female,Left breast,Cluster1,0,8,University College Hospital London,Surgery,Subvalvar aortic stenosis repair,40.7846,40.7846,CTScan
+396,benign,1168278,dead,Cytological,1,Interpersonal,Male,Left breast,Cluster1,1,8,Liverpool Heart and Chest Hospital,Surgery,Subvalvar aortic stenosis repair,40.7826,40.7826,Checkup
+397,benign,1176187,alive,Cytological,1,User-Item,Female,Left breast,Cluster1,0,7,National,Surgery,Supravalvar aortic stenosis repair,41.7856,41.7856,Payment
+398,benign,1196263,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,5,Great Ormond Street Hospital for Sick Children,Surgery,Supravalvar aortic stenosis repair,41.7846,41.7846,Mrscan
+399,benign,1196475,alive,Cytological,0,User-User,Female,Right breast,Cluster1,0,6,Wessex Cardiothoracic Centre Southampton,Surgery,Supravalvar aortic stenosis repair,41.7826,41.7826,Pharmacy
+400,benign,1206314,dead,Cytological,1,User-User,Female,Right breast,Cluster1,1,7,'Royal Liverpool Children''s Hospital',Surgery,Supravalvar aortic stenosis repair,42.7856,42.7856,Consultion
+401,malignant,1211265,alive,Histological,0,Interpersonal,Female,Both breasts,Cluster1,0,5,Yorkshire Heart Centre,Surgery,Supravalvar aortic stenosis repair,40.7856,40.7856,Mrscan
+402,benign,1213784,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster1,1,7,Birmingham Childrens Hospital,Surgery,Supravalvar aortic stenosis repair,40.7846,40.7846,Pharmacy
+403,benign,1223003,alive,Cytological,4,Interpersonal,Male,Right breast,Cluster1,4,7,Freeman Hospital,Surgery,Supravalvar aortic stenosis repair,40.7826,40.7826,Consultion
+404,benign,1223306,dead,Cytological,0,User-User,Female,Both breasts,Cluster1,0,8,Royal Brompton Hospital,Surgery,Supravalvar aortic stenosis repair,41.7856,41.7856,CTScan
+405,benign,1223543,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,8,Glenfield Hospital,Surgery,Supravalvar aortic stenosis repair,41.7846,41.7846,Checkup
+406,benign,1229929,alive,Histological,2,Interpersonal,Male,Both breasts,Cluster1,0,7,'Bristol Children''s Hospital',Surgery,Supravalvar aortic stenosis repair,41.7826,41.7826,Payment
+407,benign,1231853,alive,Cytological,8,User-User,Female,Left breast,Cluster1,8,7,'Guy''s Hospital',Surgery,Supravalvar aortic stenosis repair,42.7856,42.7856,Mrscan
+408,benign,1234554,dead,Cytological,0,User-Item,Female,Right breast,Cluster1,0,7,John Radcliffe Hospital,Surgery,Supravalvar aortic stenosis repair,42.7846,42.7846,Pharmacy
+409,benign,1236837,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,7,Liverpool Heart and Chest Hospital,Surgery,Supravalvar aortic stenosis repair,42.7826,42.7826,Consultion
+410,benign,1237674,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,8,Queen Elizabeth Hospital Birmingham,Surgery,Supravalvar aortic stenosis repair,43.7856,43.7856,CTScan
+411,benign,1238021,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,9,National,Surgery,TAPVD Repair + Arterial Shunt,41.7856,41.7856,Checkup
+412,benign,1238464,dead,Histological,0,User-Item,Male,Left breast,Cluster2,0,7,Birmingham Childrens Hospital,Surgery,TAPVD Repair + Arterial Shunt,41.7846,41.7846,Payment
+413,malignant,1238633,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster2,0,7,'Guy''s Hospital',Surgery,TAPVD Repair + Arterial Shunt,41.7826,41.7826,Mrscan
+414,benign,1238915,alive,Cytological,0,User-Item,Female,Left breast,Cluster2,0,6,'Royal Liverpool Children''s Hospital',Surgery,TAPVD Repair + Arterial Shunt,42.7856,42.7856,Pharmacy
+415,malignant,1238948,alive,Cytological,0,User-User,Female,Right breast,Cluster2,0,5,Freeman Hospital,Surgery,TAPVD Repair + Arterial Shunt,42.7846,42.7846,Consultion
+416,benign,1239232,dead,Cytological,1,User-Item,Female,Right breast,Cluster2,0,7,Royal Brompton Hospital,Surgery,TAPVD Repair + Arterial Shunt,42.7826,42.7826,CTScan
+417,malignant,1239347,alive,Histological,0,User-User,Female,Both breasts,Cluster2,0,7,John Radcliffe Hospital,Surgery,TAPVD Repair + Arterial Shunt,43.7856,43.7856,Checkup
+418,benign,1239967,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,5,National,Surgery,Tetralogy repair,43.7846,43.7846,Payment
+419,benign,1240337,alive,Cytological,2,User-User,Male,Right breast,Cluster2,1,7,Great Ormond Street Hospital for Sick Children,Surgery,Tetralogy repair,43.7826,43.7826,Mrscan
+420,benign,1253505,dead,Cytological,4,User-User,Female,Both breasts,Cluster2, No Money""",5,'Royal Liverpool Children''s Hospital',Surgery,Tetralogy repair,44.7856,44.7856,Pharmacy
+421,benign,1255384,alive,Cytological,13,User-User,Female,Left breast,Cluster2, Music and Movies""",7,Royal Brompton Hospital,Surgery,Tetralogy repair,42.7856,42.7856,Consultion
+422,malignant,1257200,alive,Cytological,0,User-Item,Male,Both breasts,Cluster2,0,7,'Bristol Children''s Hospital',Surgery,Tetralogy repair,42.7846,42.7846,CTScan
+423,benign,1257648,alive,Histological,0,User-Item,Female,Left breast,Cluster2,0,6,Birmingham Childrens Hospital,Surgery,Tetralogy repair,42.7826,42.7826,Checkup
+424,benign,1257815,dead,Cytological,4,Interpersonal,Female,Right breast,Cluster2,4,6,Yorkshire Heart Centre,Surgery,Tetralogy repair,43.7856,43.7856,Payment
+425,benign,1257938,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster2,0,8,'Guy''s Hospital',Surgery,Tetralogy repair,43.7846,43.7846,Mrscan
+426,malignant,1258549,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,8,Freeman Hospital,Surgery,Tetralogy repair,43.7826,43.7826,Pharmacy
+427,benign,1258556,alive,Cytological,0,User-Item,Female,Left breast,Cluster2,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Tetralogy repair,44.7856,44.7856,Consultion
+428,malignant,1266154,dead,Histological,0,Interpersonal,Male,Left breast,Cluster2,0,5,Glenfield Hospital,Surgery,Tetralogy repair,44.7846,44.7846,CTScan
+429,benign,1272039,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,6,John Radcliffe Hospital,Surgery,Tetralogy repair,44.7826,44.7826,Checkup
+430,benign,1276091,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster2,1,7,University College Hospital London,Surgery,Tetralogy repair,45.7856,45.7856,Payment
+431,benign,1276091,alive,Cytological,1,User-Item,Female,Right breast,Cluster2,1,5,Manchester Royal Infirmary,Surgery,Tetralogy repair,43.7856,43.7856,Mrscan
+432,benign,1276091,dead,Cytological,13,Interpersonal,Female,Right breast,Cluster2,12,7,National,Surgery,Tetralogy with absent pulmonary valve repair,43.7846,43.7846,Pharmacy
+433,benign,1277629,alive,Cytological,0,User-User,Female,Both breasts,Cluster4,0,7,Birmingham Childrens Hospital,Surgery,Tetralogy with absent pulmonary valve repair,43.7826,43.7826,Consultion
+434,benign,1293439,alive,Histological,0,User-User,Female,Left breast,Cluster4,0,8,Glenfield Hospital,Surgery,Tetralogy with absent pulmonary valve repair,44.7856,44.7856,CTScan
+435,benign,1293439,alive,Cytological,0,Interpersonal,Male,Right breast,Cluster4,0,8,Great Ormond Street Hospital for Sick Children,Surgery,Tetralogy with absent pulmonary valve repair,44.7846,44.7846,Checkup
+436,malignant,1294562,dead,Cytological,0,Interpersonal,Female,Both breasts,Cluster4,0,7,Yorkshire Heart Centre,Surgery,Tetralogy with absent pulmonary valve repair,44.7826,44.7826,Payment
+437,malignant,1295186,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Royal Brompton Hospital,Surgery,Tetralogy with absent pulmonary valve repair,45.7856,45.7856,Mrscan
+438,benign,527337,alive,Cytological,0,User-User,Male,Both breasts,Cluster4,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,Tetralogy with absent pulmonary valve repair,45.7846,45.7846,Pharmacy
+439,benign,558538,alive,Histological,1,User-User,Female,Left breast,Cluster4,1,7,Freeman Hospital,Surgery,Tetralogy with absent pulmonary valve repair,45.7826,45.7826,Consultion
+440,benign,566509,dead,Cytological,2,Interpersonal,Female,Right breast,Cluster4,2,8,'Guy''s Hospital',Surgery,Tetralogy with absent pulmonary valve repair,46.7856,46.7856,CTScan
+441,malignant,608157,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,9,John Radcliffe Hospital,Surgery,Tetralogy with absent pulmonary valve repair,44.7856,44.7856,Checkup
+442,benign,677910,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,National,Surgery,Tricuspid valve replacement,44.7846,44.7846,Payment
+443,benign,734111,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Royal Brompton Hospital,Surgery,Tricuspid valve replacement,44.7826,44.7826,Mrscan
+444,benign,734111,dead,Cytological,0,User-Item,Male,Left breast,Cluster4,0,6,Queen Elizabeth Hospital Birmingham,Surgery,Tricuspid valve replacement,45.7856,45.7856,Pharmacy
+445,benign,780555,alive,Histological,0,User-User,Female,Left breast,Cluster4,0,5,Yorkshire Heart Centre,Surgery,Tricuspid valve replacement,45.7846,45.7846,Consultion
+446,benign,827627,alive,Cytological,0,User-Item,Male,Both breasts,Cluster4,0,7,'Bristol Children''s Hospital',Surgery,Tricuspid valve replacement,45.7826,45.7826,CTScan
+447,benign,1049837,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,7,Freeman Hospital,Surgery,Tricuspid valve replacement,46.7856,46.7856,Checkup
+448,benign,1058849,dead,Cytological,0,User-User,Female,Right breast,Cluster4,0,5,Glenfield Hospital,Surgery,Tricuspid valve replacement,46.7846,46.7846,Payment
+449,benign,1182404,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,7,Manchester Royal Infirmary,Surgery,Tricuspid valve replacement,46.7826,46.7826,Mrscan
+450,malignant,1193544,alive,Histological,121,User-User,Female,Left breast,Cluster4,103,5,Wessex Cardiothoracic Centre Southampton,Surgery,Tricuspid valve replacement,47.7856,47.7856,Pharmacy
+451,benign,1201870,alive,Cytological,3,User-User,Female,Left breast,Cluster4,2,7,University College Hospital London,Surgery,Tricuspid valve replacement,45.7856,45.7856,Consultion
+452,benign,1202253,dead,Cytological,3,User-Item,Male,Left breast,Cluster4,2,7,Birmingham Childrens Hospital,Surgery,Tricuspid valve replacement,45.7846,45.7846,CTScan
+453,benign,1227081,alive,Cytological,1,User-Item,Female,Left breast,Cluster4,1,6,Great Ormond Street Hospital for Sick Children,Surgery,Tricuspid valve replacement,45.7826,45.7826,Checkup
+454,malignant,1230994,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,6,'Guy''s Hospital',Surgery,Tricuspid valve replacement,46.7856,46.7856,Payment
+455,benign,1238410,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4, AZ",8,National,Surgery,Truncus and interruption repair,46.7846,46.7846,Mrscan
+456,malignant,1246562,dead,Histological,10,Interpersonal,Female,Right breast,Cluster4,8,8,Birmingham Childrens Hospital,Surgery,Truncus and interruption repair,46.7826,46.7826,Pharmacy
+457,malignant,1257470,alive,Cytological,0,User-Item,Female,Both breasts,Cluster4,0,7,'Bristol Children''s Hospital',Surgery,Truncus and interruption repair,47.7856,47.7856,Consultion
+458,malignant,1259008,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,5,Royal Brompton Hospital,Surgery,Truncus and interruption repair,47.7846,47.7846,Mrscan
+459,benign,1266124,alive,Cytological,0,Interpersonal,Male,Right breast,Cluster4,0,6,National,Surgery,Truncus arteriosus repair,47.7826,47.7826,Pharmacy
+460,benign,1267898,dead,Cytological,1,Interpersonal,Female,Both breasts,Cluster4,0,7,Birmingham Childrens Hospital,Surgery,Truncus arteriosus repair,48.7856,48.7856,Consultion
+461,benign,1268313,alive,Histological,0,User-Item,Female,Left breast,Cluster4,0,5,Freeman Hospital,Surgery,Truncus arteriosus repair,46.7856,46.7856,CTScan
+462,benign,1268804,alive,Cytological,3,Interpersonal,Male,Both breasts,Cluster4,1,7,'Guy''s Hospital',Surgery,Truncus arteriosus repair,46.7846,46.7846,Checkup
+463,benign,1276091,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,7,'Royal Liverpool Children''s Hospital',Surgery,Truncus arteriosus repair,46.7826,46.7826,Payment
+464,benign,1280258,dead,Cytological,0,User-User,Male,Both breasts,Cluster4,0,8,Great Ormond Street Hospital for Sick Children,Surgery,Truncus arteriosus repair,47.7856,47.7856,Mrscan
+465,benign,1293966,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster4,1,8,Royal Brompton Hospital,Surgery,Truncus arteriosus repair,47.7846,47.7846,Pharmacy
+466,malignant,1296572,alive,Cytological,6,Interpersonal,Female,Right breast,Cluster4,4,7,'Bristol Children''s Hospital',Surgery,Truncus arteriosus repair,47.7826,47.7826,Consultion
+467,malignant,1298416,alive,Histological,2,Interpersonal,Female,Right breast,Cluster4,1,7,Yorkshire Heart Centre,Surgery,Truncus arteriosus repair,48.7856,48.7856,CTScan
+468,malignant,1299596,dead,Cytological,5,User-User,Female,Left breast,Cluster4,3,7,Glenfield Hospital,Surgery,Truncus arteriosus repair,48.7846,48.7846,Checkup
+469,benign,1105524,alive,Cytological,1,User-User,Female,Left breast,Cluster4, No Money""",7,John Radcliffe Hospital,Surgery,Truncus arteriosus repair,48.7826,48.7826,Payment
+470,benign,1181685,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster4,0,8,Wessex Cardiothoracic Centre Southampton,Surgery,Truncus arteriosus repair,49.7856,49.7856,Mrscan
+471,benign,1211594,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,9,National,Surgery,VSD Repair,47.7856,47.7856,Pharmacy
+472,benign,1238777,dead,Histological,0,User-Item,Female,Left breast,Cluster4,0,6,Great Ormond Street Hospital for Sick Children,Surgery,VSD Repair,47.7846,47.7846,Consultion
+473,benign,1257608,alive,Cytological,10,Interpersonal,Female,Right breast,Cluster4,3,7,Royal Brompton Hospital,Surgery,VSD Repair,47.7826,47.7826,CTScan
+474,benign,1269574,alive,Cytological,2,User-Item,Female,Right breast,Cluster4,1,6,Birmingham Childrens Hospital,Surgery,VSD Repair,48.7856,48.7856,Checkup
+475,benign,1277145,alive,Cytological,0,User-User,Female,Both breasts,Cluster4,0,5,Yorkshire Heart Centre,Surgery,VSD Repair,48.7846,48.7846,Payment
+476,benign,1287282,dead,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,'Royal Liverpool Children''s Hospital',Surgery,VSD Repair,48.7826,48.7826,Mrscan
+477,benign,1296025,alive,Cytological,0,User-User,Male,Right breast,Cluster4,0,7,'Bristol Children''s Hospital',Surgery,VSD Repair,49.7856,49.7856,Pharmacy
+478,benign,1296263,alive,Histological,0,User-User,Female,Both breasts,Cluster4,0,5,'Guy''s Hospital',Surgery,VSD Repair,49.7846,49.7846,Consultion
+479,benign,1296593,alive,Cytological,2,User-User,Female,Left breast,Cluster4,0,7,Wessex Cardiothoracic Centre Southampton,Surgery,VSD Repair,49.7826,49.7826,Mrscan
+480,malignant,1299161,dead,Cytological,0,User-User,Male,Both breasts,Cluster4,0,5,Freeman Hospital,Surgery,VSD Repair,50.7856,50.7856,Pharmacy
+481,benign,1301945,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,7,Glenfield Hospital,Surgery,VSD Repair,48.7856,48.7856,Consultion
+482,benign,1302428,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,7,John Radcliffe Hospital,Surgery,VSD Repair,48.7846,48.7846,CTScan
+483,malignant,1318169,alive,Histological,1,User-Item,Female,Right breast,Cluster4,1,6,Liverpool Heart and Chest Hospital,Surgery,VSD Repair,48.7826,48.7826,Checkup
+484,malignant,474162,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,6,'King''s College Hospital',Surgery,VSD Repair,49.7856,49.7856,Payment
+485,benign,787451,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster4,1,8,Manchester Royal Infirmary,Surgery,VSD Repair,49.7846,49.7846,Mrscan
+486,benign,1002025,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster4,0,8,University College Hospital London,Surgery,VSD Repair,49.7826,49.7826,Pharmacy
+487,benign,1070522,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,Nottingham City Hospital,Surgery,VSD Repair,50.7856,50.7856,Consultion
+488,malignant,1073960,dead,Cytological,3,Interpersonal,Female,Left breast,Cluster4,0,5,National,Catheter,Aortic balloon valvotomy,50.7846,50.7846,CTScan
+489,malignant,1076352,alive,Histological,0,Interpersonal,Female,Right breast,Cluster4,0,6,Royal Brompton Hospital,Catheter,Aortic balloon valvotomy,50.7826,50.7826,Checkup
+490,malignant,1084139,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,7,Yorkshire Heart Centre,Catheter,Aortic balloon valvotomy,51.7856,51.7856,Payment
+491,benign,1115293,alive,Cytological,0,User-Item,Female,Both breasts,Cluster4,0,5,Great Ormond Street Hospital for Sick Children,Catheter,Aortic balloon valvotomy,49.7856,49.7856,Mrscan
+492,malignant,1119189,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,'Royal Liverpool Children''s Hospital',Catheter,Aortic balloon valvotomy,49.7846,49.7846,Pharmacy
+493,benign,1133991,alive,Cytological,0,User-User,Male,Right breast,Cluster4,0,7,Glenfield Hospital,Catheter,Aortic balloon valvotomy,49.7826,49.7826,Consultion
+494,malignant,1142706,alive,Histological,1,User-User,Female,Both breasts,Cluster4,1,8,'Guy''s Hospital',Catheter,Aortic balloon valvotomy,50.7856,50.7856,CTScan
+495,benign,1155967,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,8,'Bristol Children''s Hospital',Catheter,Aortic balloon valvotomy,50.7846,50.7846,Checkup
+496,benign,1170945,dead,Cytological,0,Interpersonal,Male,Both breasts,Cluster4,0,7,Manchester Royal Infirmary,Catheter,Aortic balloon valvotomy,50.7826,50.7826,Payment
+497,benign,1181567,alive,Cytological,4,Interpersonal,Female,Left breast,Cluster4,2,7,Wessex Cardiothoracic Centre Southampton,Catheter,Aortic balloon valvotomy,51.7856,51.7856,Mrscan
+498,benign,1182404,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,7,John Radcliffe Hospital,Catheter,Aortic balloon valvotomy,51.7846,51.7846,Pharmacy
+499,benign,1204558,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,7,Freeman Hospital,Catheter,Aortic balloon valvotomy,51.7826,51.7826,Consultion
+500,benign,1217952,dead,Histological,0,Interpersonal,Female,Left breast,Cluster4,0,8,Birmingham Childrens Hospital,Catheter,Aortic balloon valvotomy,52.7856,52.7856,Mrscan
+501,benign,1224565,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,9,Queen Elizabeth Hospital Birmingham,Catheter,Aortic balloon valvotomy,50.7856,50.7856,Pharmacy
+502,benign,1238186,alive,Cytological,0,User-Item,Male,Left breast,Cluster4,0,7,National,Catheter,ASD closure (catheter),50.7846,50.7846,Consultion
+503,benign,1253917,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Royal Brompton Hospital,Catheter,ASD closure (catheter),50.7826,50.7826,CTScan
+504,benign,1265899,dead,Cytological,0,User-Item,Female,Left breast,Cluster4,0,6,'Bristol Children''s Hospital',Catheter,ASD closure (catheter),51.7856,51.7856,Checkup
+505,benign,1268766,alive,Histological,6,User-User,Female,Right breast,Cluster4,6,5,Glenfield Hospital,Catheter,ASD closure (catheter),51.7846,51.7846,Payment
+506,benign,1277268,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,7,Yorkshire Heart Centre,Catheter,ASD closure (catheter),51.7826,51.7826,Mrscan
+507,malignant,1286943,alive,Cytological,1,User-User,Female,Both breasts,Cluster4,1,7,John Radcliffe Hospital,Catheter,ASD closure (catheter),52.7856,52.7856,Pharmacy
+508,benign,1295508,dead,Cytological,1,User-User,Female,Left breast,Cluster4,1,5,Freeman Hospital,Catheter,ASD closure (catheter),52.7846,52.7846,Consultion
+509,benign,1297327,alive,Cytological,0,User-User,Male,Right breast,Cluster4,0,7,'Guy''s Hospital',Catheter,ASD closure (catheter),52.7826,52.7826,CTScan
+510,benign,1297522,alive,Cytological,0,User-User,Female,Both breasts,Cluster4,0,5,Liverpool Heart and Chest Hospital,Catheter,ASD closure (catheter),53.7856,53.7856,Checkup
+511,benign,1298360,alive,Histological,0,User-User,Female,Left breast,Cluster4,0,7,Birmingham Childrens Hospital,Catheter,ASD closure (catheter),51.7856,51.7856,Payment
+512,benign,1299924,dead,Cytological,0,User-Item,Male,Both breasts,Cluster4,0,7,Wessex Cardiothoracic Centre Southampton,Catheter,ASD closure (catheter),51.7846,51.7846,Mrscan
+513,benign,1299994,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,6,Queen Elizabeth Hospital Birmingham,Catheter,ASD closure (catheter),51.7826,51.7826,Pharmacy
+514,benign,1304595,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,6,Manchester Royal Infirmary,Catheter,ASD closure (catheter),52.7856,52.7856,Consultion
+515,malignant,1306282,alive,Cytological,1,Interpersonal,Female,Right breast,Cluster4,1,8,'St George''s Hospital',Catheter,ASD closure (catheter),52.7846,52.7846,CTScan
+516,malignant,1313325,dead,Histological,2,Interpersonal,Female,Left breast,Cluster4,2,8,'Royal Liverpool Children''s Hospital',Catheter,ASD closure (catheter),52.7826,52.7826,Checkup
+517,benign,1320077,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,Great Ormond Street Hospital for Sick Children,Catheter,ASD closure (catheter),53.7856,53.7856,Payment
+518,benign,1320077,alive,Cytological,2,Interpersonal,Male,Left breast,Cluster4,1,5,Nottingham City Hospital,Catheter,ASD closure (catheter),53.7846,53.7846,Mrscan
+519,benign,1320304,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,6,Royal Sussex County Hospital,Catheter,ASD closure (catheter),53.7826,53.7826,Pharmacy
+520,malignant,1330439,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,University College Hospital London,Catheter,ASD closure (catheter),54.7856,54.7856,Consultion
+521,benign,333093,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,5,St Marys Hospital,Catheter,ASD closure (catheter),52.7856,52.7856,Mrscan
+522,benign,369565,alive,Histological,3,Interpersonal,Female,Right breast,Cluster4,2,7,Hammersmith Hospital,Catheter,ASD closure (catheter),52.7846,52.7846,Pharmacy
+523,malignant,412300,alive,Cytological,4,User-User,Female,Both breasts,Cluster4,4,7,Northern General Hospital,Catheter,ASD closure (catheter),52.7826,52.7826,Consultion
+524,malignant,672113,dead,Cytological,1,User-User,Female,Left breast,Cluster4,1,8,St Thomas Hospital,Catheter,ASD closure (catheter),53.7856,53.7856,CTScan
+525,benign,749653,alive,Cytological,15,Interpersonal,Male,Right breast,Cluster4,12,8,North Staffordshire Hospital,Catheter,ASD closure (catheter),53.7846,53.7846,Checkup
+526,benign,769612,alive,Cytological,5,Interpersonal,Female,Both breasts,Cluster4,4,7,'King''s College Hospital',Catheter,ASD closure (catheter),53.7826,53.7826,Payment
+527,benign,769612,alive,Histological,2,Interpersonal,Female,Left breast,Cluster4, No Money""",7,Essex Cardiothoracic Centre,Catheter,ASD closure (catheter),54.7856,54.7856,Mrscan
+528,benign,798429,dead,Cytological,6,User-User,Male,Both breasts,Cluster4,4,7,Blackpool Victoria Hospital,Catheter,ASD closure (catheter),54.7846,54.7846,Pharmacy
+529,benign,807657,alive,Cytological,15,User-User,Female,Left breast,Cluster4,15,7,University Hospital Coventry,Catheter,ASD closure (catheter),54.7826,54.7826,Consultion
+530,benign,8233704,alive,Cytological,10,Interpersonal,Female,Right breast,Cluster4,8,8,Hull Royal Infirmary,Catheter,ASD closure (catheter),55.7856,55.7856,CTScan
+531,malignant,837480,alive,Cytological,6,User-User,Female,Right breast,Cluster4,2,9,Wolverhampton Heart Centre,Catheter,ASD closure (catheter),53.7856,53.7856,Checkup
+532,benign,867392,dead,Cytological,5,User-Item,Female,Left breast,Cluster4,4,7,National,Catheter,Blade atrial septostomy,53.7846,53.7846,Payment
+533,benign,869828,alive,Histological,5,Interpersonal,Female,Left breast,Cluster4, No Money""",7,'Bristol Children''s Hospital',Catheter,Blade atrial septostomy,53.7826,53.7826,Mrscan
+534,benign,1043068,alive,Cytological,6,User-Item,Male,Left breast,Cluster4,3,6,Freeman Hospital,Catheter,Blade atrial septostomy,54.7856,54.7856,Pharmacy
+535,benign,1056171,alive,Cytological,10,User-User,Female,Left breast,Cluster4,3,5,'Guy''s Hospital',Catheter,Blade atrial septostomy,54.7846,54.7846,Consultion
+536,benign,1061990,dead,Cytological,5,User-Item,Male,Both breasts,Cluster4,4,7,'Royal Liverpool Children''s Hospital',Catheter,Blade atrial septostomy,54.7826,54.7826,CTScan
+537,benign,1113061,alive,Cytological,10,User-User,Female,Left breast,Cluster4,10,7,Royal Brompton Hospital,Catheter,Blade atrial septostomy,55.7856,55.7856,Checkup
+538,benign,1116192,alive,Histological,5,User-User,Female,Right breast,Cluster4,4,5,National,Catheter,Coarctation angioplasty,55.7846,55.7846,Payment
+539,benign,1135090,alive,Cytological,3,User-User,Female,Right breast,Cluster4,3,7,'Royal Liverpool Children''s Hospital',Catheter,Coarctation angioplasty,55.7826,55.7826,Mrscan
+540,benign,1145420,dead,Cytological,1,User-User,Female,Left breast,Cluster4, No Money""",5,Royal Brompton Hospital,Catheter,Coarctation angioplasty,56.7856,56.7856,Pharmacy
+541,benign,1158157,alive,Cytological,7,User-User,Female,Left breast,Cluster4,6,7,Birmingham Childrens Hospital,Catheter,Coarctation angioplasty,54.7856,54.7856,Consultion
+542,benign,1171578,alive,Cytological,0,User-Item,Male,Left breast,Cluster4,0,7,'Guy''s Hospital',Catheter,Coarctation angioplasty,54.7846,54.7846,Mrscan
+543,benign,1174841,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster4,1,6,Wessex Cardiothoracic Centre Southampton,Catheter,Coarctation angioplasty,54.7826,54.7826,Pharmacy
+544,benign,1184586,dead,Histological,1,User-Item,Female,Left breast,Cluster4,1,6,'Bristol Children''s Hospital',Catheter,Coarctation angioplasty,55.7856,55.7856,Consultion
+545,benign,1186936,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,8,Freeman Hospital,Catheter,Coarctation angioplasty,55.7846,55.7846,CTScan
+546,benign,1197527,alive,Cytological,1,User-Item,Female,Right breast,Cluster4,1,8,Great Ormond Street Hospital for Sick Children,Catheter,Coarctation angioplasty,55.7826,55.7826,Checkup
+547,malignant,1222464,alive,Cytological,0,User-User,Female,Both breasts,Cluster4,0,7,Glenfield Hospital,Catheter,Coarctation angioplasty,56.7856,56.7856,Payment
+548,benign,1240603,dead,Cytological,1,User-User,Female,Left breast,Cluster4,1,5,Yorkshire Heart Centre,Catheter,Coarctation angioplasty,56.7846,56.7846,Mrscan
+549,benign,1240603,alive,Histological,2,User-User,Male,Right breast,Cluster4,1,6,John Radcliffe Hospital,Catheter,Coarctation angioplasty,56.7826,56.7826,Pharmacy
+550,malignant,1241035,alive,Cytological,1,User-User,Female,Both breasts,Cluster4,1,7,National,Catheter,Coarctation stenting,57.7856,57.7856,Consultion
+551,benign,1287971,alive,Cytological,1,User-User,Female,Left breast,Cluster4,1,5,'Bristol Children''s Hospital',Catheter,Coarctation stenting,55.7856,55.7856,CTScan
+552,benign,1289391,dead,Cytological,0,User-Item,Male,Both breasts,Cluster1,0,7,Royal Brompton Hospital,Catheter,Coarctation stenting,55.7846,55.7846,Checkup
+553,benign,1299924,alive,Cytological,1,User-Item,Female,Left breast,Cluster1,1,7,'Guy''s Hospital',Catheter,Coarctation stenting,55.7826,55.7826,Payment
+554,benign,1306339,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,8,Yorkshire Heart Centre,Catheter,Coarctation stenting,56.7856,56.7856,Mrscan
+555,benign,1313658,alive,Histological,1,Interpersonal,Female,Right breast,Cluster1,0,8,Queen Elizabeth Hospital Birmingham,Catheter,Coarctation stenting,56.7846,56.7846,Pharmacy
+556,benign,1313982,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,7,John Radcliffe Hospital,Catheter,Coarctation stenting,56.7826,56.7826,Consultion
+557,benign,1321264,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,Great Ormond Street Hospital for Sick Children,Catheter,Coarctation stenting,57.7856,57.7856,CTScan
+558,benign,1321321,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster1,0,7,Manchester Royal Infirmary,Catheter,Coarctation stenting,57.7846,57.7846,Checkup
+559,benign,1321348,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,7,Wessex Cardiothoracic Centre Southampton,Catheter,Coarctation stenting,57.7826,57.7826,Payment
+560,benign,1321931,dead,Histological,1,Interpersonal,Female,Left breast,Cluster1,1,8,Glenfield Hospital,Catheter,Coarctation stenting,58.7856,58.7856,Mrscan
+561,benign,1321942,alive,Cytological,0,User-Item,Female,Right breast,Cluster1,0,9,University College Hospital London,Catheter,Coarctation stenting,56.7856,56.7856,Pharmacy
+562,benign,1321942,alive,Cytological,9,Interpersonal,Female,Right breast,Cluster1,6,6,Birmingham Childrens Hospital,Catheter,Coarctation stenting,56.7846,56.7846,Consultion
+563,benign,1328331,alive,Cytological,2,User-User,Female,Both breasts,Cluster1,2,7,Freeman Hospital,Catheter,Coarctation stenting,56.7826,56.7826,Checkup
+564,benign,1328755,dead,Cytological,1,User-User,Female,Left breast,Cluster1,1,5,'Royal Liverpool Children''s Hospital',Catheter,Coarctation stenting,57.7856,57.7856,Payment
+565,benign,1331405,alive,Cytological,1,Interpersonal,Male,Right breast,Cluster1,1,7,National,Catheter,Implantable Cardioverter Defibrillator,57.7846,57.7846,Mrscan
+566,malignant,1331412,alive,Histological,20,Interpersonal,Female,Both breasts,Cluster1,18,7,Yorkshire Heart Centre,Catheter,Implantable Cardioverter Defibrillator,57.7826,57.7826,Pharmacy
+567,benign,1333104,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster1,2,8,Royal Brompton Hospital,Catheter,Implantable Cardioverter Defibrillator,58.7856,58.7856,Consultion
+568,benign,1334071,dead,Cytological,0,User-User,Male,Both breasts,Cluster1,0,8,Glenfield Hospital,Catheter,Implantable Cardioverter Defibrillator,58.7846,58.7846,CTScan
+569,Normal,1343068,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,'Bristol Children''s Hospital',Catheter,Implantable Cardioverter Defibrillator,58.7826,58.7826,Checkup
+570,Benign,1343374,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,7,'Royal Liverpool Children''s Hospital',Catheter,Implantable Cardioverter Defibrillator,59.7856,59.7856,Payment
+571,Uncertain,1344121,alive,Histological,1,User-User,Female,Right breast,Cluster1,1,7,'Guy''s Hospital',Catheter,Implantable Cardioverter Defibrillator,57.7856,57.7856,Mrscan
+572,Suspicious,142932,dead,Cytological,2,User-Item,Female,Left breast,Cluster1,2,7,Great Ormond Street Hospital for Sick Children,Catheter,Implantable Cardioverter Defibrillator,57.7846,57.7846,Pharmacy
+573,Malignant,183936,alive,Cytological,5,Interpersonal,Female,Left breast,Cluster1,5,7,Birmingham Childrens Hospital,Catheter,Implantable Cardioverter Defibrillator,57.7826,57.7826,Consultion
+574,benign,324382,alive,Cytological,0,User-Item,Male,Left breast,Cluster1,0,7,Liverpool Heart and Chest Hospital,Catheter,Implantable Cardioverter Defibrillator,58.7856,58.7856,CTScan
+575,malignant,378275,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,6,University College Hospital London,Catheter,Implantable Cardioverter Defibrillator,58.7846,58.7846,Checkup
+576,benign,385103,dead,Cytological,0,User-Item,Female,Left breast,Cluster1,0,5,National,Catheter,PDA closure (catheter),58.7826,58.7826,Payment
+577,benign,690557,alive,Histological,0,User-User,Female,Right breast,Cluster1,0,7,Birmingham Childrens Hospital,Catheter,PDA closure (catheter),59.7856,59.7856,Mrscan
+578,benign,695091,alive,Cytological,0,User-User,Female,Right breast,Cluster1,0,7,'Royal Liverpool Children''s Hospital',Catheter,PDA closure (catheter),59.7846,59.7846,Pharmacy
+579,benign,695219,alive,Cytological,0,User-User,Female,Both breasts,Cluster1,0,5,Royal Brompton Hospital,Catheter,PDA closure (catheter),59.7826,59.7826,Consultion
+580,benign,824249,dead,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,Great Ormond Street Hospital for Sick Children,Catheter,PDA closure (catheter),60.7856,60.7856,CTScan
+581,benign,871549,alive,Cytological,0,User-User,Male,Right breast,Cluster1,0,5,Yorkshire Heart Centre,Catheter,PDA closure (catheter),58.7856,58.7856,Checkup
+582,malignant,878358,alive,Histological,0,User-Item,Female,Both breasts,Cluster1,0,7,'Bristol Children''s Hospital',Catheter,PDA closure (catheter),58.7846,58.7846,Payment
+583,malignant,1107684,alive,Cytological,0,User-Item,Female,Left breast,Cluster1,0,7,'Guy''s Hospital',Catheter,PDA closure (catheter),58.7826,58.7826,Mrscan
+584,benign,1115762,dead,Cytological,0,Interpersonal,Male,Both breasts,Cluster1,0,6,Glenfield Hospital,Catheter,PDA closure (catheter),59.7856,59.7856,Pharmacy
+585,benign,1217717,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster1,0,6,Wessex Cardiothoracic Centre Southampton,Catheter,PDA closure (catheter),59.7846,59.7846,Consultion
+586,benign,1239420,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster1,0,8,Freeman Hospital,Catheter,PDA closure (catheter),59.7826,59.7826,CTScan
+587,malignant,1254538,alive,Cytological,1,User-Item,Female,Right breast,Cluster2,1,8,John Radcliffe Hospital,Catheter,PDA closure (catheter),60.7856,60.7856,Checkup
+588,benign,1261751,dead,Histological,176,Interpersonal,Female,Left breast,Cluster1,170,7,Manchester Royal Infirmary,Catheter,PDA closure (catheter),60.7846,60.7846,Payment
+589,malignant,1268275,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster1,0,5,University College Hospital London,Catheter,PDA closure (catheter),60.7826,60.7826,Mrscan
+590,benign,1272166,alive,Cytological,5,Interpersonal,Male,Left breast,Cluster2,5,6,Queen Elizabeth Hospital Birmingham,Catheter,PDA closure (catheter),61.7856,61.7856,Pharmacy
+591,malignant,1294261,alive,Cytological,3,User-Item,Female,Left breast,Cluster1,3,7,Northern General Hospital,Catheter,PDA closure (catheter),59.7856,59.7856,Consultion
+592,malignant,1295529,dead,Cytological,2,Interpersonal,Female,Left breast,Cluster1,2,5,National,Catheter,PFO closure (catheter),59.7846,59.7846,CTScan
+593,malignant,1298484,alive,Histological,0,User-User,Female,Right breast,Cluster2,0,7,Royal Brompton Hospital,Catheter,PFO closure (catheter),59.7826,59.7826,Checkup
+594,benign,1311875,alive,Cytological,6,User-User,Female,Right breast,Cluster1,6,7,John Radcliffe Hospital,Catheter,PFO closure (catheter),60.7856,60.7856,Payment
+595,malignant,1315506,alive,Cytological,16,Interpersonal,Female,Both breasts,Cluster1,12,8,'Bristol Children''s Hospital',Catheter,PFO closure (catheter),60.7846,60.7846,Mrscan
+596,benign,1320141,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster2,0,8,Queen Elizabeth Hospital Birmingham,Catheter,PFO closure (catheter),60.7826,60.7826,Pharmacy
+597,benign,1325309,alive,Cytological,2,Interpersonal,Male,Right breast,Cluster1,1,7,Royal Sussex County Hospital,Catheter,PFO closure (catheter),61.7856,61.7856,Consultion
+598,benign,1333063,alive,Cytological,0,User-User,Female,Both breasts,Cluster1,0,6,'St George''s Hospital',Catheter,PFO closure (catheter),61.7846,61.7846,Mrscan
+599,benign,1333495,alive,Histological,116,User-User,Female,Left breast,Cluster2,99,5,Wessex Cardiothoracic Centre Southampton,Catheter,PFO closure (catheter),61.7826,61.7826,Pharmacy
+600,benign,1334659,dead,Cytological,11,Interpersonal,Male,Both breasts,Cluster1,11,7,Yorkshire Heart Centre,Catheter,PFO closure (catheter),62.7856,62.7856,Consultion
+601,benign,1336798,alive,Cytological,22,User-User,Female,Left breast,Cluster1, No Money""",7,'King''s College Hospital',Catheter,PFO closure (catheter),60.7856,60.7856,CTScan
+602,benign,1344449,alive,Cytological,9,User-Item,Female,Right breast,Cluster2,6,5,Glenfield Hospital,Catheter,PFO closure (catheter),60.7846,60.7846,Checkup
+603,benign,1350568,alive,Cytological,20,Interpersonal,Female,Right breast,Cluster1,17,7,Liverpool Heart and Chest Hospital,Catheter,PFO closure (catheter),60.7826,60.7826,Payment
+604,malignant,1352663,dead,Histological,22,User-Item,Female,Left breast,Cluster1,19,5,Nottingham City Hospital,Catheter,PFO closure (catheter),61.7856,61.7856,Mrscan
+605,malignant,188336,alive,Cytological,10,User-User,Female,Left breast,Cluster2, read me review!""",7,'Guy''s Hospital',Catheter,PFO closure (catheter),61.7846,61.7846,Pharmacy
+606,malignant,352431,alive,Cytological,23,User-Item,Male,Left breast,Cluster1,16,7,Manchester Royal Infirmary,Catheter,PFO closure (catheter),61.7826,61.7826,Consultion
+607,benign,353098,alive,Cytological,20,User-User,Female,Left breast,Cluster1,19,6,St Marys Hospital,Catheter,PFO closure (catheter),62.7856,62.7856,CTScan
+608,benign,411453,dead,Cytological,0,User-User,Male,Both breasts,Cluster2,0,6,University College Hospital London,Catheter,PFO closure (catheter),62.7846,62.7846,Checkup
+609,malignant,557583,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,8,Hammersmith Hospital,Catheter,PFO closure (catheter),62.7826,62.7826,Payment
+610,benign,636375,alive,Histological,0,User-User,Female,Right breast,Cluster1,0,8,St Thomas Hospital,Catheter,PFO closure (catheter),63.7856,63.7856,Mrscan
+611,malignant,736150,alive,Cytological,0,User-User,Female,Right breast,Cluster1,0,7,Freeman Hospital,Catheter,PFO closure (catheter),61.7856,61.7856,Pharmacy
+612,malignant,803531,dead,Cytological,0,User-Item,Female,Left breast,Cluster2,0,5,Essex Cardiothoracic Centre,Catheter,PFO closure (catheter),61.7846,61.7846,Consultion
+613,malignant,822829,alive,Cytological,0,User-Item,Female,Left breast,Cluster2,0,6,North Staffordshire Hospital,Catheter,PFO closure (catheter),61.7826,61.7826,CTScan
+614,benign,1016634,alive,Cytological,5,Interpersonal,Male,Left breast,Cluster2,5,7,Northern General Hospital,Catheter,PFO closure (catheter),62.7856,62.7856,Checkup
+615,benign,1031608,alive,Histological,0,Interpersonal,Female,Left breast,Cluster2,0,5,Wolverhampton Heart Centre,Catheter,PFO closure (catheter),62.7846,62.7846,Payment
+616,benign,1041043,dead,Cytological,24,Interpersonal,Female,Left breast,Cluster2,10,7,'Royal Liverpool Children''s Hospital',Catheter,PFO closure (catheter),62.7826,62.7826,Mrscan
+617,benign,1042252,alive,Cytological,2,User-Item,Female,Right breast,Cluster2,2,7,University Hospital Coventry,Catheter,PFO closure (catheter),63.7856,63.7856,Pharmacy
+618,benign,1057067,alive,Cytological,2,Interpersonal,Female,Right breast,Cluster2,0,8,National,Catheter,Pulmonary artery stenting,63.7846,63.7846,Consultion
+619,benign,1061990,alive,Cytological,6,Interpersonal,Female,Both breasts,Cluster2,6,8,Birmingham Childrens Hospital,Catheter,Pulmonary artery stenting,63.7826,63.7826,Mrscan
+620,benign,1073836,dead,Cytological,2,Interpersonal,Female,Left breast,Cluster2,1,7,Great Ormond Street Hospital for Sick Children,Catheter,Pulmonary artery stenting,64.7856,64.7856,Pharmacy
+621,benign,1083817,alive,Histological,8,User-Item,Male,Right breast,Cluster2,8,7,Yorkshire Heart Centre,Catheter,Pulmonary artery stenting,62.7856,62.7856,Consultion
+622,benign,1096352,alive,Cytological,8,Interpersonal,Female,Both breasts,Cluster2,7,7,'Guy''s Hospital',Catheter,Pulmonary artery stenting,62.7846,62.7846,CTScan
+623,benign,1140597,alive,Cytological,0,User-User,Female,Left breast,Cluster2,0,7,Royal Brompton Hospital,Catheter,Pulmonary artery stenting,62.7826,62.7826,Checkup
+624,benign,1149548,dead,Cytological,7,User-User,Male,Both breasts,Cluster2,7,8,'Bristol Children''s Hospital',Catheter,Pulmonary artery stenting,63.7856,63.7856,Payment
+625,benign,1174009,alive,Cytological,7,Interpersonal,Female,Left breast,Cluster2,7,9,John Radcliffe Hospital,Catheter,Pulmonary artery stenting,63.7846,63.7846,Mrscan
+626,benign,1183596,alive,Histological,15,Interpersonal,Female,Right breast,Cluster2,8,7,Glenfield Hospital,Catheter,Pulmonary artery stenting,63.7826,63.7826,Pharmacy
+627,Normal,1190386,alive,Cytological,4,Interpersonal,Female,Right breast,Cluster2,4,7,'Royal Liverpool Children''s Hospital',Catheter,Pulmonary artery stenting,64.7856,64.7856,Consultion
+628,Benign,1190546,dead,Cytological,0,User-User,Female,Left breast,Cluster2,0,6,Manchester Royal Infirmary,Catheter,Pulmonary artery stenting,64.7846,64.7846,CTScan
+629,Uncertain,1213273,alive,Cytological,9,User-User,Female,Left breast,Cluster4,9,5,Freeman Hospital,Catheter,Pulmonary artery stenting,64.7826,64.7826,Checkup
+630,Suspicious,1218982,alive,Cytological,6,Interpersonal,Male,Left breast,Cluster4,6,7,Wessex Cardiothoracic Centre Southampton,Catheter,Pulmonary artery stenting,65.7856,65.7856,Payment
+631,Malignant,1225382,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,7,University College Hospital London,Catheter,Pulmonary artery stenting,63.7856,63.7856,Mrscan
+632,benign,1235807,dead,Histological,9,User-Item,Female,Left breast,Cluster4,9,5,Queen Elizabeth Hospital Birmingham,Catheter,Pulmonary artery stenting,63.7846,63.7846,Pharmacy
+633,benign,1238777,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,7,National,Catheter,Pulmonary balloon valvoplasty,63.7826,63.7826,Consultion
+634,malignant,1253955,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,5,'Royal Liverpool Children''s Hospital',Catheter,Pulmonary balloon valvoplasty,64.7856,64.7856,CTScan
+635,benign,1257366,alive,Cytological,15,User-User,Female,Both breasts,Cluster4,11,7,Royal Brompton Hospital,Catheter,Pulmonary balloon valvoplasty,64.7846,64.7846,Checkup
+636,benign,1260659,dead,Cytological,6,User-Item,Female,Left breast,Cluster4,6,7,Great Ormond Street Hospital for Sick Children,Catheter,Pulmonary balloon valvoplasty,64.7826,64.7826,Payment
+637,malignant,1268952,alive,Histological,0,User-User,Male,Right breast,Cluster4,0,6,'Bristol Children''s Hospital',Catheter,Pulmonary balloon valvoplasty,65.7856,65.7856,Mrscan
+638,benign,1275807,alive,Cytological,13,User-User,Female,Both breasts,Cluster4,13,6,Birmingham Childrens Hospital,Catheter,Pulmonary balloon valvoplasty,65.7846,65.7846,Pharmacy
+639,benign,1277792,alive,Cytological,4,User-User,Female,Left breast,Cluster4,4,8,Yorkshire Heart Centre,Catheter,Pulmonary balloon valvoplasty,65.7826,65.7826,Consultion
+640,benign,1277792,dead,Cytological,11,User-User,Male,Both breasts,Cluster4,10,8,'Guy''s Hospital',Catheter,Pulmonary balloon valvoplasty,66.7856,66.7856,Mrscan
+641,benign,1285722,alive,Cytological,0,User-User,Female,Left breast,Cluster4,0,7,Wessex Cardiothoracic Centre Southampton,Catheter,Pulmonary balloon valvoplasty,64.7856,64.7856,Pharmacy
+642,benign,1288608,alive,Cytological,28,User-Item,Female,Right breast,Cluster4,28,5,Glenfield Hospital,Catheter,Pulmonary balloon valvoplasty,64.7846,64.7846,Consultion
+643,benign,1290203,alive,Histological,0,User-Item,Female,Right breast,Cluster4,0,6,Freeman Hospital,Catheter,Pulmonary balloon valvoplasty,64.7826,64.7826,CTScan
+644,benign,1294413,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,John Radcliffe Hospital,Catheter,Pulmonary balloon valvoplasty,65.7856,65.7856,Checkup
+645,benign,1299596,alive,Cytological,1,Interpersonal,Female,Left breast,Cluster4,1,5,Manchester Royal Infirmary,Catheter,Pulmonary balloon valvoplasty,65.7846,65.7846,Payment
+646,benign,1303489,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster4,0,7,Queen Elizabeth Hospital Birmingham,Catheter,Pulmonary balloon valvoplasty,65.7826,65.7826,Mrscan
+647,benign,1311033,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,University College Hospital London,Catheter,Pulmonary balloon valvoplasty,66.7856,66.7856,Pharmacy
+648,benign,1311108,dead,Histological,0,Interpersonal,Female,Left breast,Cluster4,0,8,National,Catheter,Pulmonary valvotomy (radiofrequency),66.7846,66.7846,Consultion
+649,malignant,1315807,alive,Cytological,3,Interpersonal,Female,Right breast,Cluster4,3,8,'Royal Liverpool Children''s Hospital',Catheter,Pulmonary valvotomy (radiofrequency),66.7826,66.7826,CTScan
+650,benign,1318671,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,7,'Guy''s Hospital',Catheter,Pulmonary valvotomy (radiofrequency),67.7856,67.7856,Checkup
+651,benign,1319609,alive,Cytological,0,User-Item,Female,Both breasts,Cluster4,0,7,Royal Brompton Hospital,Catheter,Pulmonary valvotomy (radiofrequency),65.7856,65.7856,Payment
+652,benign,1323477,dead,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,Great Ormond Street Hospital for Sick Children,Catheter,Pulmonary valvotomy (radiofrequency),65.7846,65.7846,Mrscan
+653,benign,1324572,alive,Cytological,0,User-User,Male,Right breast,Cluster4,0,7,Glenfield Hospital,Catheter,Pulmonary valvotomy (radiofrequency),65.7826,65.7826,Pharmacy
+654,benign,1324681,alive,Histological,0,User-User,Female,Both breasts,Cluster4,0,8,Wessex Cardiothoracic Centre Southampton,Catheter,Pulmonary valvotomy (radiofrequency),66.7856,66.7856,Consultion
+655,benign,1325159,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,9,'Bristol Children''s Hospital',Catheter,Pulmonary valvotomy (radiofrequency),66.7846,66.7846,CTScan
+656,benign,1326892,dead,Cytological,0,Interpersonal,Male,Both breasts,Cluster4,0,7,John Radcliffe Hospital,Catheter,Pulmonary valvotomy (radiofrequency),66.7826,66.7826,Checkup
+657,benign,1330361,alive,Cytological,2,Interpersonal,Female,Left breast,Cluster4,2,7,Birmingham Childrens Hospital,Catheter,Pulmonary valvotomy (radiofrequency),67.7856,67.7856,Payment
+658,benign,1333877,alive,Cytological,0,User-User,Female,Right breast,Cluster4,0,6,Yorkshire Heart Centre,Catheter,Pulmonary valvotomy (radiofrequency),67.7846,67.7846,Mrscan
+659,malignant,1334015,alive,Histological,0,User-User,Female,Right breast,Cluster4,0,5,University College Hospital London,Catheter,Pulmonary valvotomy (radiofrequency),67.7826,67.7826,Pharmacy
+660,benign,1334667,dead,Cytological,1,Interpersonal,Female,Left breast,Cluster4,1,7,National,Catheter,Radiofrequency ablation for supraventricular tachycardia,68.7856,68.7856,Consultion
+661,benign,1339781,alive,Cytological,22,User-User,Female,Left breast,Cluster4,19,7,Great Ormond Street Hospital for Sick Children,Catheter,Radiofrequency ablation for supraventricular tachycardia,66.7856,66.7856,Mrscan
+662,benign,1339781,alive,Cytological,71,User-Item,Male,Left breast,Cluster4,66,5,Royal Brompton Hospital,Catheter,Radiofrequency ablation for supraventricular tachycardia,66.7846,66.7846,Pharmacy
+663,benign,13454352,alive,Cytological,0,Interpersonal,Female,Left breast,Cluster4,0,7,'Bristol Children''s Hospital',Catheter,Radiofrequency ablation for supraventricular tachycardia,66.7826,66.7826,Consultion
+664,benign,1345452,dead,Cytological,2,User-Item,Female,Left breast,Cluster4,2,5,'Guy''s Hospital',Catheter,Radiofrequency ablation for supraventricular tachycardia,67.7856,67.7856,CTScan
+665,benign,1345593,alive,Histological,22,User-User,Female,Right breast,Cluster4,19,7,'Royal Liverpool Children''s Hospital',Catheter,Radiofrequency ablation for supraventricular tachycardia,67.7846,67.7846,Checkup
+666,benign,1347749,alive,Cytological,0,User-Item,Female,Right breast,Cluster4,0,7,Yorkshire Heart Centre,Catheter,Radiofrequency ablation for supraventricular tachycardia,67.7826,67.7826,Payment
+667,benign,1347943,alive,Cytological,29,User-User,Female,Both breasts,Cluster4,28,6,Glenfield Hospital,Catheter,Radiofrequency ablation for supraventricular tachycardia,68.7856,68.7856,Mrscan
+668,benign,1348851,dead,Cytological,71,User-User,Female,Left breast,Cluster4,66,6,Freeman Hospital,Catheter,Radiofrequency ablation for supraventricular tachycardia,68.7846,68.7846,Pharmacy
+669,malignant,1350319,alive,Cytological,0,User-User,Male,Right breast,Cluster4,0,8,Birmingham Childrens Hospital,Catheter,Radiofrequency ablation for supraventricular tachycardia,68.7826,68.7826,Consultion
+670,malignant,1350423,alive,Histological,24,User-User,Female,Both breasts,Cluster4,21,8,National,Catheter,Recoarctation angioplasty,69.7856,69.7856,CTScan
+671,malignant,1352848,alive,Cytological,24,User-User,Female,Left breast,Cluster4,20,7,Birmingham Childrens Hospital,Catheter,Recoarctation angioplasty,67.7856,67.7856,Checkup
+672,benign,1353092,dead,Cytological,2,User-Item,Male,Both breasts,Cluster4,2,5,Royal Brompton Hospital,Catheter,Recoarctation angioplasty,67.7846,67.7846,Payment
+673,benign,1354840,alive,Cytological,4,User-Item,Female,Left breast,Cluster4,2,6,Great Ormond Street Hospital for Sick Children,Catheter,Recoarctation angioplasty,67.7826,67.7826,Mrscan
+674,benign,1354840,alive,Cytological,3,Interpersonal,Female,Right breast,Cluster4,3,7,Yorkshire Heart Centre,Catheter,Recoarctation angioplasty,68.7856,68.7856,Pharmacy
+675,benign,1355260,alive,Cytological,4,Interpersonal,Female,Right breast,Cluster4,4,5,'Bristol Children''s Hospital',Catheter,Recoarctation angioplasty,68.7846,68.7846,Consultion
+676,benign,1365075,dead,Histological,16,Interpersonal,Female,Left breast,Cluster4,14,7,John Radcliffe Hospital,Catheter,Recoarctation angioplasty,68.7826,68.7826,CTScan
+677,benign,1365328,alive,Cytological,0,User-Item,Female,Left breast,Cluster4,0,7,Wessex Cardiothoracic Centre Southampton,Catheter,Recoarctation angioplasty,69.7856,69.7856,Checkup
+678,benign,1368267,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster4,0,8,'Guy''s Hospital',Catheter,Recoarctation angioplasty,69.7846,69.7846,Payment
+679,benign,1368273,alive,Cytological,76,Interpersonal,Female,Left breast,Cluster4,69,8,'Royal Liverpool Children''s Hospital',Catheter,Recoarctation angioplasty,69.7826,69.7826,Mrscan
+680,benign,1368882,dead,Cytological,5,Interpersonal,Male,Both breasts,Cluster4,5,7,Glenfield Hospital,Catheter,Recoarctation angioplasty,70.7856,70.7856,Pharmacy
+681,malignant,1369821,alive,Histological,6,User-Item,Female,Left breast,Cluster4,6,7,Freeman Hospital,Catheter,Recoarctation angioplasty,68.7856,68.7856,Consultion
+682,malignant,1371026,alive,Cytological,26,Interpersonal,Female,Right breast,Cluster4,24,7,Queen Elizabeth Hospital Birmingham,Catheter,Recoarctation angioplasty,68.7846,68.7846,Mrscan
+683,benign,1371920,alive,Cytological,7,User-User,Female,Right breast,Cluster4,7,7,University College Hospital London,Catheter,Recoarctation angioplasty,68.7826,68.7826,Pharmacy
+684,benign,466906,dead,Cytological,23,User-User,Female,Left breast,Cluster4,22,8,Manchester Royal Infirmary,Catheter,Recoarctation angioplasty,69.7856,69.7856,Consultion
+685,benign,466906,alive,Cytological,6,Interpersonal,Female,Left breast,Cluster4,3,9,National,Catheter,VSD closure (catheter),69.7846,69.7846,CTScan
+686,benign,534555,alive,Cytological,0,Interpersonal,Male,Left breast,Cluster4,0,6,Birmingham Childrens Hospital,Catheter,VSD closure (catheter),69.7826,69.7826,Checkup
+687,benign,536708,alive,Histological,8,Interpersonal,Female,Left breast,Cluster4,7,7,'Bristol Children''s Hospital',Catheter,VSD closure (catheter),70.7856,70.7856,Payment
+688,benign,566346,dead,Cytological,0,User-User,Female,Left breast,Cluster4,0,5,Royal Brompton Hospital,Catheter,VSD closure (catheter),70.7846,70.7846,Mrscan
+689,Normal,603148,alive,Cytological,1,User-User,Female,Right breast,Cluster4,1,7,John Radcliffe Hospital,Catheter,VSD closure (catheter),70.7826,70.7826,Pharmacy
+690,Benign,654546,alive,Cytological,0,Interpersonal,Female,Right breast,Cluster4,0,7,Glenfield Hospital,Catheter,VSD closure (catheter),71.7856,71.7856,Consultion
+691,Uncertain,654546,alive,Cytological,1,User-User,Female,Both breasts,Cluster4,1,8,Yorkshire Heart Centre,Catheter,VSD closure (catheter),69.7856,69.7856,CTScan
+692,Suspicious,695091,dead,Histological,0,User-Item,Female,Left breast,Cluster4,0,8,'Guy''s Hospital',Catheter,VSD closure (catheter),69.7846,69.7846,Checkup
+693,Malignant,714039,alive,Cytological,23,Interpersonal,Male,Right breast,Cluster4,22,7,Queen Elizabeth Hospital Birmingham,Catheter,VSD closure (catheter),69.7826,69.7826,Payment
+694,benign,763235,alive,Cytological,0,User-Item,Female,Both breasts,Cluster4,0,7,Royal Sussex County Hospital,Catheter,VSD closure (catheter),70.7856,70.7856,Mrscan
+695,Normal,776715,alive,Cytological,0,User-User,Female,Left breast,Cluster1,0,7,'Royal Liverpool Children''s Hospital',Catheter,VSD closure (catheter),70.7846,70.7846,Pharmacy
+696,Benign,841769,dead,Cytological,0,User-Item,Male,Both breasts,Cluster1,0,7,Manchester Royal Infirmary,Catheter,VSD closure (catheter),70.7826,70.7826,Consultion
+697,Uncertain,888820,alive,Cytological,4,User-User,Female,Left breast,Cluster1,3,7,Wessex Cardiothoracic Centre Southampton,Catheter,VSD closure (catheter),71.7856,71.7856,CTScan
+698,Suspicious,897471,alive,Histological,0,User-User,Female,Right breast,Cluster1,0,7,University College Hospital London,Catheter,VSD closure (catheter),71.7846,71.7846,Checkup
+699,Malignant,897471,alive,Cytological,0,User-User,Female,Right breast,Cluster1,0,6,'King''s College Hospital',Catheter,VSD closure (catheter),71.7826,71.7826,Payment

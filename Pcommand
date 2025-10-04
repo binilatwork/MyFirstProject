@@ -1,0 +1,10 @@
+jps
+start-all.sh
+jps
+hadoop fs -mkdir /Disease
+hadoop fs -put /home/user/Desktop/DiseasePrediction/Projects/Prediction.csv /Disease
+cd /home/user/Desktop/DiseasePrediction/Projects
+hadoop jar Knn.jar Knn /Disease/dataset.csv /Disease/output
+cd /home/user/Desktop/DiseasePrediction
+java -cp Disease.jar similar
+stop-all.sh
